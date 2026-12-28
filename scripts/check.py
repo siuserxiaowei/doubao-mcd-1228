@@ -89,7 +89,8 @@ def main():
     photo_refs = sorted(set(re.findall(r'assets/photos/[A-Za-z0-9_.-]+', html_text)))
     for ref in photo_refs:
         fp = ROOT / ref
-        if not fp.exists() or fp.stat().st_size < 10000:
+        min_bytes = 500 if fp.name.startswith("qr_") else 10000
+        if not fp.exists() or fp.stat().st_size < min_bytes:
             errors.append(f"Missing or low-quality photo asset: {ref}")
     if "wx.qlogo.cn" in html_text or "mmhead" in html_text:
         errors.append("Hotlinked WeChat avatar URL found in index.html; must use local assets/avatars/")

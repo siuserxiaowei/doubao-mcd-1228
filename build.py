@@ -292,16 +292,34 @@ def render_featured_demo(featured):
     if not featured:
         return ""
     chips = "".join(f'<span class="platform-chip">{esc(h)}</span>' for h in featured.get("highlights", []))
+    actions = []
+    if featured.get("url"):
+        actions.append(
+            f'<a class="btn btn-primary btn-sm" href="{esc(featured["url"])}" target="_blank" rel="noopener noreferrer">在线试玩一等奖 ↗</a>'
+        )
+    if featured.get("repo_url"):
+        actions.append(
+            f'<a class="btn btn-secondary btn-sm" href="{esc(featured["repo_url"])}" target="_blank" rel="noopener noreferrer">GitHub 源码 ↗</a>'
+        )
+    qr_html = ""
+    if featured.get("qr_image"):
+        qr_html = f"""<div class="featured-demo-qr">
+    <img src="{esc(featured["qr_image"])}" alt="扫码试玩一等奖《一织到底》" width="112" height="112" loading="lazy" decoding="async">
+    <span>微信扫码即玩</span>
+  </div>"""
     return f"""<article class="featured-demo">
   <div class="featured-demo-media">
     <img src="{esc(featured["image"])}" alt="{esc(featured["title"])}" loading="lazy" decoding="async">
   </div>
   <div class="featured-demo-body">
     <span class="rt-badge">{esc(featured["badge"])}</span>
-    <h4>{esc(featured["title"])} · {esc(featured["subtitle"])}</h4>
+    <h4>{esc(featured["title"])}</h4>
+    <p class="featured-demo-sub">{esc(featured["subtitle"])}</p>
     <p>{esc(featured["summary"])}</p>
     <div class="card-platforms">{chips}</div>
+    <div class="featured-demo-actions">{"".join(actions)}</div>
   </div>
+  {qr_html}
 </article>"""
 
 

@@ -1,14 +1,17 @@
 {
-  "version": "v2.0-final-awards",
+  "version": "v2.1-verified-winner-qr",
   "submission_form_url": "https://www.doubao.com/share/base/form/shrcna3thX9hTn82VDahmejjq7c",
-  "status_note": "基于 6 小时完整飞书会议纪要与微信群实况整理：全员以「羊」为主题 100 分钟现场开造，共 11 组（第 1–10 组 + 国王与王后组）参与最终鸡腿牌投票（每人 3 票，不可自投）。",
+  "status_note": "基于 6 小时完整飞书会议纪要、第 10 组汇报 PPT 与 GitHub 实测地址整理：全员以「羊」为主题 100 分钟现场开造，共 11 组（第 1–10 组 + 国王与王后组）参与最终鸡腿牌投票（每人 3 票，不可自投）。",
   "featured_demo": {
     "badge": "🏆 全场一等奖 · 最多鸡腿奖（14 票 · 含毕导 1 票）",
-    "title": "第 10 组《一剪到底 / 咩有烦恼》",
-    "subtitle": "3D 羊毛毡质感解压剃毛 & 大小同款围巾彩蛋小游戏",
-    "image": "assets/photos/demo_mieyoufannao.jpg",
-    "summary": "十全十美组（塔塔·TATALAB / chelleli / Bamboo / siuser小伟）100 分钟现场产出：PRD + 设计图交豆包工作半小时出毛毡风首版，落地 Three.js 3D 呼吸小羊、沿刀口卷毛落篮、电推音效、80% 织围巾 + 100% 大小同款围巾彩蛋、15 款围巾图鉴与针织衫拼单裂变玩法，摘得一等奖（安克耳机 + 豆包工作年费会员 + 奖牌）。",
-    "highlights": ["14 票全场最高", "3D 羊毛毡解压剃毛", "100% 大小同款围巾彩蛋", "针织衫拼单裂变闭环"]
+    "title": "第 10 组《一织到底》（咩有烦恼 · 桃卷的毛线铺）",
+    "subtitle": "3D 羊毛毡质感解压剪羊毛 & 围巾图鉴小游戏 · Slogan：十全十美，一针到位",
+    "image": "assets/photos/demo_g10_winner.jpg",
+    "qr_image": "assets/photos/qr_g10_winner.png",
+    "url": "https://beatatata.github.io/mie-daisy/",
+    "repo_url": "https://github.com/Beatatata/mie-daisy",
+    "summary": "十全十美组（塔塔·TATALAB 产品经理 / chelleli 车车设计 / Bamboo 竹子营销 / siuser小伟开发）100 分钟现场夺冠作品：PRD + 3D 毛毡视觉交豆包工作半小时出首版，打造「轻轻推毛 → 挑一条围巾（剃满 100% 小羊解锁同款）→ 我的围巾册（15 款图鉴）」治愈闭环与针织衫拼单裂变玩法，摘得一等奖（安克耳机 + 豆包工作年费会员 + 奖牌）。",
+    "highlights": ["14 票全场最高", "扫码手机即玩", "3D 羊毛毡三屏交互", "15 款围巾图鉴与拼单裂变"]
   },
   "slots": [
     {
@@ -16,17 +19,18 @@
       "team": "第 10 组 · 十全十美组",
       "status": "winner-1",
       "award": "🏆 一等奖 · 14 票",
-      "title": "《一剪到底 / 咩有烦恼》（3D 解压剃羊毛）",
+      "title": "《一织到底》（咩有烦恼 · 桃卷的毛线铺）",
       "members": "塔塔·TATALAB · chelleli · Bamboo · siuser小伟",
-      "summary": "对标解压修马蹄/捏捏视频，鼠标推子剃羊毛织围巾 + 100% 同款围巾彩蛋 + 针织衫拼单盲盒裂变；获毕导 1 票与全场最高 14 票，奖品为安克耳机 + 豆包工作年费会员 + 奖牌。",
-      "image": "assets/photos/demo_mieyoufannao.jpg"
+      "summary": "Slogan「十全十美，一针到位」：3D 羊毛毡解压剪羊毛、挑颜色花样织围巾（剃满 100% 小羊戴同款）+ 15 款围巾册与针织衫拼单裂变；获毕导 1 票与全场最高 14 票，奖品为安克耳机 + 豆包工作年费会员 + 奖牌。",
+      "url": "https://beatatata.github.io/mie-daisy/",
+      "image": "assets/photos/demo_g10_winner.jpg"
     },
     {
       "id": "G-KING",
       "team": "国王与王后组（花色组）",
       "status": "winner-2",
       "award": "🥈 二等奖 · 12 票",
-      "title": "《豆姐星球 · 斗显神通小镇》",
+      "title": "《豆姐星球 · 豆显神通冬日奇遇》",
       "members": "苍何 · 梁金鑫（梁狗蛋） · Sherry小水 · 阿囤囤",
       "summary": "3D 互动麦当劳小镇 + 摩天轮，融入 Seed 2.6 案例、韭菜羊哲学与搭建者彩蛋；终极彩蛋用麦当劳杯盖黑胶唱片机展开致敬信：「所有轻巧的绽放，都曾历经千百次笨拙的尝试」。每人获安克录音豆。"
     },
