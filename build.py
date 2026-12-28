@@ -217,18 +217,6 @@ def render_gallery(photos):
   </figcaption>
 </figure>"""
         )
-    out.append(
-        """<article class="photo-card photo-card-cta">
-  <a class="photo-trigger" href="https://m.alltuu.com/album/9fd2d35baaebb64affd5345c80ef92b9/?from=qrCode&amp;menu=live" target="_blank" rel="noopener noreferrer" aria-label="前往喔图查看完整现场照片直播">
-    <img src="assets/photos/alltuu_cover.png" alt="1228 豆包工作邀你灵感开麦 · 喔图照片直播封面" loading="lazy" decoding="async">
-    <span class="photo-tag">实时云相册 ↗</span>
-  </a>
-  <div class="photo-meta">
-    <strong>喔图现场照片直播（持续更新）</strong>
-    <span>摄影摄像全程跟拍中，点击直达完整云相册查看圆桌、开放麦与 12 组 Demo 原片。</span>
-  </div>
-</article>"""
-    )
     return "\n".join(out)
 
 

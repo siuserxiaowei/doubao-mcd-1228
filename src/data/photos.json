@@ -1,82 +1,173 @@
 {
   "album_url": "https://m.alltuu.com/album/9fd2d35baaebb64affd5345c80ef92b9/?from=qrCode&menu=live",
-  "note": "收录 11 张高清本地实拍与现场可玩 Demo 实机图（5 张官方布置/伴手礼 + 1 张现场抽卡分组实拍 + 5 张黑客松作品实机图）+ 1 张喔图实时云相册直达卡，共 12 宫格对称画廊，支持全屏灯箱浏览。",
+  "note": "从 539 张喔图官方原片中经多路视觉筛选出 19 张全天最具代表性的高清大片，搭配 5 款黑客松作品实机图，共 24 宫格对称画廊（6×4），支持全屏灯箱浏览。",
   "photos": [
     {
-      "id": "venue_standees",
-      "file": "assets/photos/venue_standees.jpg",
-      "title": "麦当劳叔叔 × 奶昔大哥 × 汉堡神偷联名主墙",
-      "caption": "上海麦当劳新梅广场店 2F 全套联名墙面立牌与空中吊牌：「辛苦一年，加个鸡腿！」",
-      "tag": "现场布置"
+      "id": "live_group_final",
+      "file": "assets/photos/live_group_final.jpg",
+      "title": "1228 豆包工作 × 麦当劳全场收官大合影",
+      "caption": "毕导（持鸡腿）、胡宏基老胡（红头巾）、麦当劳薯条装主持人、林月半子、袋鼠帝、siuser小伟与全场创作者齐聚新梅广场 2F。",
+      "tag": "全场大合影"
     },
     {
-      "id": "venue_mirror",
-      "file": "assets/photos/venue_mirror.jpg",
-      "title": "烟花异形打卡镜 & 豆包持鸡腿立牌",
-      "caption": "签到区热门打卡点：弧形烟花镜面 + 豆包工作联名立牌 + 麦当劳叔叔主题展架。",
-      "tag": "打卡点"
+      "id": "live_venue_mcd",
+      "file": "assets/photos/live_venue_mcd.jpg",
+      "title": "麦当劳巨型金拱门 × 豆包工作主会场",
+      "caption": "上海麦当劳新梅广场店 2F：巨型发光金拱门横跨红色烟花联名长桌，「豆包工作」亚克力立牌与联名角色墙全景。",
+      "tag": "联名会场"
     },
     {
-      "id": "venue_tables",
-      "file": "assets/photos/venue_tables.jpg",
-      "title": "「辛苦一年，加个鸡腿」联名餐桌与亚克力桌牌",
-      "caption": "全桌铺设粉紫渐变联名桌贴与豆包工作亚克力立牌，100 分钟开造现场工位。",
-      "tag": "开造工位"
+      "id": "live_food_bar",
+      "file": "assets/photos/live_food_bar.jpg",
+      "title": "「无限偷啃」麦当劳汉堡饮品补给台",
+      "caption": "堆满安格斯 MAX 厚牛堡、冰美式与冷饮的能量补给台，配「算力满格」「AI新时代 我们用豆包工作」联名立牌。",
+      "tag": "无限偷啃"
     },
     {
-      "id": "venue_bags",
-      "file": "assets/photos/venue_bags.jpg",
-      "title": "定制牛皮纸餐袋与限定人物贴纸",
-      "caption": "麦当劳经典牛皮纸餐袋封口全部换上豆包工作限定卡通贴纸，放开吃、随便造。",
-      "tag": "联名周边"
+      "id": "live_host_opening",
+      "file": "assets/photos/live_host_opening.jpg",
+      "title": "麦当劳薯条装主持开场 · 放开吃，随便造",
+      "caption": "身穿麦当劳薯条人偶装、头戴汉堡发箍的主持人持鸡腿麦开场，背后主屏亮出「豆包工作 × 麦当劳 · AI 绝活大会」。",
+      "tag": "开场瞬间"
     },
     {
-      "id": "venue_swag",
-      "file": "assets/photos/venue_swag.jpg",
-      "title": "12.28 限定伴手礼礼盒全套",
-      "caption": "内含鸡腿/薯条捏捏、胶片透卡、豆姐加鸡腿贴纸、瑞幸咖啡卡及造景贴纸。",
-      "tag": "伴手礼"
+      "id": "live_roundtable_5",
+      "file": "assets/photos/live_roundtable_5.jpg",
+      "title": "圆桌 5 位联创完整同框 · 2026 模型大事记",
+      "caption": "左起刘聪NLP、甲木、苍何、袋鼠帝与主持摸鱼小李同台复盘：2026 全年发布 158 款主流模型（国外 76 + 国内 82）。",
+      "tag": "圆桌 5 人"
     },
     {
-      "id": "onsite_tarot_swords6",
-      "file": "assets/photos/onsite_tarot_swords6.jpg",
-      "title": "开场抽卡组队现场实拍 · 宝剑 6",
-      "caption": "新梅广场 2F 麦当劳现场真实抓拍：手持塔罗牌「宝剑 6」寻找 6 号队友（摄影：Allen丁翔）。",
-      "tag": "现场实拍"
+      "id": "live_bidao_laohu",
+      "file": "assets/photos/live_bidao_laohu.jpg",
+      "title": "毕导 × 老胡胡宏基 × 薯条装同台互动",
+      "caption": "特邀嘉宾毕导开场将「身份反差最大」特别趣味票颁给前货拉拉司机胡宏基（老胡），全场掌声雷动。",
+      "tag": "毕导互动"
+    },
+    {
+      "id": "live_jiamu_liucong",
+      "file": "assets/photos/live_jiamu_liucong.jpg",
+      "title": "甲木 × 刘聪NLP 桌面共创纪实大片",
+      "caption": "两位蓝皮书联创在麦当劳纸杯与豆包工作桌贴旁并肩紧盯屏幕探讨实战工作流，暖光质感拉满。",
+      "tag": "共创纪实"
+    },
+    {
+      "id": "live_voting_peak",
+      "file": "assets/photos/live_voting_peak.jpg",
+      "title": "全场高举鸡腿手牌投票高潮",
+      "caption": "「加鸡腿时间」11 组路演结束后，每人 3 票高举炸鸡腿手牌现场公开计票，气氛嗨翻全场。",
+      "tag": "鸡腿投票"
+    },
+    {
+      "id": "live_openmic_t46",
+      "file": "assets/photos/live_openmic_t46.jpg",
+      "title": "开放麦 #01 · Table for Six 詹子扬（肖老师）",
+      "caption": "分享《有时好的 AI 产品不必让人知道它是 AI》：1 年做到 10 万+ 月活、每月超 1 万人线下见面、超 5000 万小红书曝光。",
+      "tag": "开放麦 #01"
+    },
+    {
+      "id": "live_openmic_fanhan",
+      "file": "assets/photos/live_openmic_fanhan.jpg",
+      "title": "开放麦 #02 · 泛函《如何毫不费力地追上 AI 的发展》",
+      "caption": "AI 猎头 & 播客主理人泛函拆解业务工程与增长工程：靠豆包工作 + 飞书触发器跑出招聘 90% 自动化与婚礼期全托管。",
+      "tag": "开放麦 #02"
+    },
+    {
+      "id": "live_openmic_caibucai",
+      "file": "assets/photos/live_openmic_caibucai.jpg",
+      "title": "开放麦 #03 · 蔡不菜 × 麦当劳金拱门",
+      "caption": "10 万粉 AI 博主蔡不菜在金色拱门「早麦晚豆 一天不愁」立牌前微笑分享《AI 如何让我们成为理想中的大人》。",
+      "tag": "开放麦 #03"
+    },
+    {
+      "id": "live_openmic_esther",
+      "file": "assets/photos/live_openmic_esther.jpg",
+      "title": "开放麦 #03 · Esther不二现场分享",
+      "caption": "Esther不二（胸牌「不二」）手持鸡腿牌在「豆包工作 AI绝活大会」主立牌前讲述裸辞后的秩序感与长期主义。",
+      "tag": "开放麦 #03"
+    },
+    {
+      "id": "live_openmic_laohu",
+      "file": "assets/photos/live_openmic_laohu.jpg",
+      "title": "开放麦 #04 · 老胡胡宏基与豆包金句大屏",
+      "caption": "「遇事不懂问豆包，满屏洋文找豆包，撞见术语弹报错——干脆直接甩豆包！」零基础逆袭的真实样本点燃全场。",
+      "tag": "开放麦 #04"
+    },
+    {
+      "id": "live_hackathon_pano",
+      "file": "assets/photos/live_hackathon_pano.jpg",
+      "title": "100 分钟黑客松与路演全景",
+      "caption": "挂满豆包工作吊旗的麦当劳门店座无虚席，各小组围坐笔记本实时开发并在大屏前轮番展示「羊」主题作品。",
+      "tag": "黑客松全景"
+    },
+    {
+      "id": "live_award_1st_g10",
+      "file": "assets/photos/live_award_1st_g10.jpg",
+      "title": "🏆 一等奖「最多鸡腿奖」· 第 10 组合影",
+      "caption": "14 票全场最高（含毕导 1 票）：塔塔·TATALAB、chelleli 车车、Bamboo 竹子、siuser小伟手持金色鸡腿奖牌合影。",
+      "tag": "一等奖颁奖"
+    },
+    {
+      "id": "live_award_2nd",
+      "file": "assets/photos/live_award_2nd.jpg",
+      "title": "🥈 二等奖「食至名归奖」· 王组 & 第 5 组合影",
+      "caption": "并列 12 票：国王与王后组（苍何、阿囤囤、Sherry小水等）与第 5 组（小雨等）共同手持粉色奶昔奖牌合影。",
+      "tag": "二等奖颁奖"
+    },
+    {
+      "id": "live_award_3rd_g8",
+      "file": "assets/photos/live_award_3rd_g8.jpg",
+      "title": "🥉 三等奖「薯你敢想奖」· 第 8 组合影",
+      "caption": "9 票第 4 名：一起发财组合（H💭、刘聪NLP、雪佬AI边界、BubbleBrain）手持蓝色薯条奖牌领奖。",
+      "tag": "三等奖颁奖"
+    },
+    {
+      "id": "live_award_3rd_g6",
+      "file": "assets/photos/live_award_3rd_g6.jpg",
+      "title": "🥉 三等奖「薯你敢想奖」· 第 6 组合影",
+      "caption": "7 票并列第 5 名：Mia🌟、李守一 Demon、Allen丁翔（小A聊聊AI）等凭借《豆包羊跳一跳》领奖合影。",
+      "tag": "三等奖颁奖"
+    },
+    {
+      "id": "live_award_3rd_g2",
+      "file": "assets/photos/live_award_3rd_g2.jpg",
+      "title": "🥉 三等奖「薯你敢想奖」· 第 2 组合影",
+      "caption": "7 票并列第 5 名（含毕导 1 票）：水的离子积、甜菜等凭借《咩有加班》手持蓝色薯条奖牌领奖合影。",
+      "tag": "三等奖颁奖"
     },
     {
       "id": "demo_g10_winner",
       "file": "assets/photos/demo_g10_winner.jpg",
-      "title": "一等奖 · 第 10 组《一织到底（桃卷的毛线铺）》",
-      "caption": "14 票全场最高（含毕导 1 票）：3D 羊毛毡剪羊毛、挑同款围巾与 15 款围巾册，支持扫码直达在线试玩。",
+      "title": "一等奖 Demo · 第 10 组《一织到底（桃卷的毛线铺）》",
+      "caption": "3D 羊毛毡剪羊毛、挑同款围巾与 15 款围巾册，支持扫码直达在线试玩（beatatata.github.io/mie-daisy）。",
       "tag": "一等奖 Demo"
     },
     {
       "id": "demo_group8_facai",
       "file": "assets/photos/demo_group8_facai.jpg",
-      "title": "三等奖 · 第 8 组《谁是卧底·找羊版》",
-      "caption": "9 票（刘聪NLP / 雪佬AI边界 / BubbleBrain / H💭）：聚会找卧底 + 单人羊群找狼 + 纯代码《三阳开泰》。",
+      "title": "三等奖 Demo · 第 8 组《谁是卧底·找羊版》",
+      "caption": "聚会找卧底 + 单人眼力羊群找狼 + 纯代码《三阳开泰》祝福视频，支持在线试玩。",
       "tag": "三等奖 Demo"
     },
     {
       "id": "demo_mieyoujiaban",
       "file": "assets/photos/demo_mieyoujiaban.jpg",
-      "title": "三等奖 · 第 2 组《咩有加班》",
-      "caption": "7 票并列第 5（含毕导 1 票，水的离子积 / so 等）：Three.js 3D 办公室化身六种羊创飞领导、逼批假条。",
+      "title": "三等奖 Demo · 第 2 组《咩有加班》",
+      "caption": "Three.js 3D 办公室化身六种羊创飞领导、逼批假条、抢年终奖，全音效由 Seed Audio 1.5 生成。",
       "tag": "三等奖 Demo"
     },
     {
       "id": "demo_doubaoyang_jump",
       "file": "assets/photos/demo_doubaoyang_jump.jpg",
-      "title": "三等奖 · 第 6 组《豆包羊跳一跳》",
-      "caption": "7 票并列第 5（Allen丁翔 / 李守一 Demon / Mia🌟）：麦当劳薯条可乐元素三车道跑酷，集鸡块变身。",
+      "title": "三等奖 Demo · 第 6 组《豆包羊跳一跳》",
+      "caption": "麦当劳薯条可乐元素三车道跑酷小游戏，支持左右变道、上滑跳跃与集鸡块变身。",
       "tag": "三等奖 Demo"
     },
     {
       "id": "demo_yangyang_jianzhi",
       "file": "assets/photos/demo_yangyang_jianzhi.jpg",
-      "title": "第 1 组《凭空画，AI 一剪一剪剪出羊》",
-      "caption": "5 票（胡宏基 / Esther不二 / 李祥瑞等）：全场唯一调用摄像头识别手势剪非遗六大流派窗花。",
+      "title": "第 1 组 Demo ·《凭空画，AI 一剪一剪剪出羊》",
+      "caption": "全场唯一调用物理摄像头追踪手势的组别，实时剪出陕北/蔚县/扬州等六大非遗流派剪纸。",
       "tag": "硬件互动 Demo"
     }
   ]
