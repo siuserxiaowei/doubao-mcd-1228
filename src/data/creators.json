@@ -10,11 +10,11 @@
     "feishu_directory_url": "https://vi8r050ecuz.feishu.cn/docx/Oz9kdHS48oQljYxXohlc8AEtnxd",
     "repo_url": "https://github.com/siuserxiaowei/doubao-mcd-1228",
     "stats": {
-      "total_accounts": 50,
-      "unique_people": 49,
-      "verified_total": 32,
+      "total_accounts": 51,
+      "unique_people": 50,
+      "verified_total": 33,
       "roundtable_guests": 5,
-      "verified_creators": 27,
+      "verified_creators": 28,
       "pending_onsite": 11,
       "organizers_staff": 5,
       "role_unconfirmed": 1
@@ -28,13 +28,14 @@
       "role": "圆桌嘉宾 · 观猹/猹与猹 MCN 核心负责人",
       "is_roundtable": true,
       "tracks": ["圆桌联创", "开源 Skill", "社区与投资"],
-      "platform_keys": ["微信公众号", "观猹", "小红书", "即刻", "GitHub"],
-      "primary_platforms": ["微信公众号", "观猹", "小红书", "即刻"],
+      "platform_keys": ["X", "微信公众号", "观猹", "小红书", "即刻", "GitHub"],
+      "primary_platforms": ["X", "微信公众号", "观猹", "小红书"],
       "copy_handle": "摸鱼小李",
       "copy_label": "公众号：摸鱼小李",
-      "one_liner": "圆桌嘉宾「小李」，《豆包工作蓝皮书》联创、观猹 / 猹与猹 MCN 核心负责人；与甲木联名开源公众号排版技能 gzh-design-skill（摸鱼绿主题）。",
+      "one_liner": "圆桌嘉宾「小李」，《豆包工作蓝皮书》联创、观猹 / 猹与猹 MCN 核心负责人；与甲木联名开源公众号排版技能 gzh-design-skill（4.7K★，摸鱼绿主题）。",
       "tags": ["豆包工作蓝皮书", "AgentWork", "观猹", "gzh-design-skill"],
       "links": [
+        {"platform": "X", "label": "X @li_mo60607", "url": "https://x.com/li_mo60607"},
         {"platform": "观猹", "label": "观猹 @moyu", "url": "https://watcha.cn/@moyu"},
         {"platform": "小红书", "label": "小红书", "url": "https://www.xiaohongshu.com/user/profile/6350c34d0000000018028b8c"},
         {"platform": "即刻", "label": "即刻", "url": "https://m.okjike.com/users/1F906861-D68F-4C03-9A88-57BFC6EB3EC1"},
@@ -68,13 +69,14 @@
       "role": "圆桌嘉宾 · NLP 算法架构师",
       "is_roundtable": true,
       "tracks": ["圆桌联创", "开源 Skill", "企业落地"],
-      "platform_keys": ["微信公众号", "知乎", "GitHub"],
-      "primary_platforms": ["微信公众号", "知乎", "GitHub"],
+      "platform_keys": ["X", "微信公众号", "知乎", "GitHub"],
+      "primary_platforms": ["X", "微信公众号", "知乎", "GitHub"],
       "copy_handle": "刘聪NLP",
       "copy_label": "公众号：刘聪NLP",
-      "one_liner": "NLP 与大模型算法架构师、《ChatGPT原理与实战》《大型语言模型实战指南》作者；开源 awesome-open-llms，联创《豆包工作蓝皮书》。",
-      "tags": ["NLP", "大模型架构", "开源维护", "豆包工作蓝皮书"],
+      "one_liner": "NLP 与大模型算法架构师、《ChatGPT原理与实战》《大型语言模型实战指南》作者；开源 liucong-skills（264★）与 awesome-open-llms，联创《豆包工作蓝皮书》。",
+      "tags": ["NLP", "大模型架构", "liucong-skills", "豆包工作蓝皮书"],
       "links": [
+        {"platform": "X", "label": "X @liucong0120", "url": "https://x.com/liucong0120"},
         {"platform": "GitHub", "label": "GitHub @liucongg", "url": "https://github.com/liucongg"},
         {"platform": "知乎", "label": "知乎 LiuCongNLP", "url": "https://www.zhihu.com/people/LiuCongNLP"},
         {"platform": "官网", "label": "豆包工作蓝皮书", "url": "https://doubaowork.homes/"}
@@ -87,13 +89,14 @@
       "role": "圆桌嘉宾 · 独立开发者 / 火山引擎领航 KOL",
       "is_roundtable": true,
       "tracks": ["圆桌联创", "开源 Skill", "OPC 独立开发"],
-      "platform_keys": ["微信公众号", "GitHub", "掘金", "小红书", "B站"],
-      "primary_platforms": ["微信公众号", "GitHub", "掘金"],
+      "platform_keys": ["X", "微信公众号", "GitHub", "掘金", "小红书", "B站"],
+      "primary_platforms": ["X", "微信公众号", "GitHub", "掘金"],
       "copy_handle": "袋鼠帝AI客栈",
       "copy_label": "公众号：袋鼠帝AI客栈",
-      "one_liner": "「袋鼠帝AI客栈」主理人、独立开发者、火山引擎领航 KOL & GLM 布道师；开源知识蒸馏技能库 cangjie-skill，联创《豆包工作蓝皮书》。",
+      "one_liner": "「袋鼠帝AI客栈」主理人、独立开发者、火山引擎领航 KOL & GLM 布道师；14K★ 开源项目 cangjie-skill 作者，联创《豆包工作蓝皮书》。",
       "tags": ["cangjie-skill", "Agent Skills", "独立开发", "豆包工作蓝皮书"],
       "links": [
+        {"platform": "X", "label": "X @aikangarooking", "url": "https://x.com/aikangarooking"},
         {"platform": "GitHub", "label": "GitHub @kangarooking", "url": "https://github.com/kangarooking"},
         {"platform": "官网", "label": "Cangjie Skill", "url": "https://cangjie-skill.com/"},
         {"platform": "掘金", "label": "稀土掘金", "url": "https://juejin.cn/user/73331603234"},
@@ -150,13 +153,14 @@
       "role": "AI / 机器学习实战博主 · 开源作者",
       "is_roundtable": false,
       "tracks": ["开源 Skill", "企业落地"],
-      "platform_keys": ["微信公众号", "GitHub"],
-      "primary_platforms": ["微信公众号", "GitHub", "个人站"],
+      "platform_keys": ["X", "微信公众号", "GitHub"],
+      "primary_platforms": ["X", "微信公众号", "GitHub", "个人站"],
       "copy_handle": "Ai学习的老章",
       "copy_label": "公众号：Ai学习的老章",
-      "one_liner": "又称「玩机器学习的章北海」，开源 28+ 本地 Agent 技能库 z-skills（代表互动作品《纸的背面》）及系列大模型白皮书与速查表。",
+      "one_liner": "又称「玩机器学习的章北海」，开源 28+ 本地 Agent 技能库 z-skills（802★，代表作《纸的背面》）及系列大模型白皮书与速查表。",
       "tags": ["z-skills", "机器学习", "大模型白皮书", "本地Agent"],
       "links": [
+        {"platform": "X", "label": "X @Changbeihai", "url": "https://x.com/Changbeihai"},
         {"platform": "GitHub", "label": "GitHub @tjxj", "url": "https://github.com/tjxj"},
         {"platform": "GitHub", "label": "z-skills 仓库", "url": "https://github.com/tjxj/z-skills"},
         {"platform": "官网", "label": "zhanglearning.com", "url": "https://zhanglearning.com"},
@@ -343,13 +347,14 @@
       "role": "AI 科技博主 · AI Builder",
       "is_roundtable": false,
       "tracks": ["开源 Skill", "OPC 独立开发"],
-      "platform_keys": ["GitHub", "抖音", "小红书", "微信公众号"],
-      "primary_platforms": ["GitHub", "抖音", "小红书", "视频号/公众号"],
+      "platform_keys": ["X", "GitHub", "抖音", "小红书", "微信公众号"],
+      "primary_platforms": ["X", "GitHub", "抖音", "小红书"],
       "copy_handle": "Sherry小水",
       "copy_label": "视频号/公众号：Sherry小水",
       "one_liner": "专注 Vibe Coding、Claude Code、Agent Skills 与自媒体提效工具；代表作 media-publish-check、Draw Your Music，曾任豆包工作校园行讲师。",
       "tags": ["media-publish-check", "Vibe Coding", "AI Builder", "豆包校园行"],
       "links": [
+        {"platform": "X", "label": "X @DuoerW12023", "url": "https://x.com/DuoerW12023"},
         {"platform": "GitHub", "label": "GitHub @XshuiAi", "url": "https://github.com/XshuiAi"},
         {"platform": "抖音", "label": "抖音", "url": "https://v.douyin.com/9_PhmenzPd4/"},
         {"platform": "小红书", "label": "小红书", "url": "https://xhslink.com/m/11P8CyKlR2D"},
@@ -404,9 +409,10 @@
       "primary_platforms": ["即刻", "抖音", "小红书", "YouTube", "GitHub"],
       "copy_handle": "栗噔噔",
       "copy_label": "全平台同名：栗噔噔",
-      "one_liner": "前腾讯产品经理、AI 科技博主、一人公司实践者、滑雪服品牌 RATATA 创始人；专注 AI 自动化视频生产流水线，开源 hyperframes-motion-library。",
-      "tags": ["hyperframes", "一人公司", "全平台同名", "视频流水线"],
+      "one_liner": "前腾讯产品经理、AI 科技博主、一人公司实践者、滑雪服品牌 RATATA 创始人；专注 AI 自动化视频生产流水线，开源 seedance-tvc-director（391★）与 hyperframes-motion-library（372★）。",
+      "tags": ["hyperframes", "seedance-tvc", "全平台同名", "视频流水线"],
       "links": [
+        {"platform": "X", "label": "X @Nutllwhy", "url": "https://x.com/Nutllwhy"},
         {"platform": "即刻", "label": "即刻", "url": "https://m.okjike.com/users/2204A477-38C8-4D9D-9705-9C9B990BE042"},
         {"platform": "YouTube", "label": "YouTube", "url": "https://www.youtube.com/@lidengdeng0301"},
         {"platform": "抖音", "label": "抖音", "url": "https://m.douyin.com/share/user/MS4wLjABAAAAsCrNzdDuN7fQtBVDuoSCSbnmCMB5qiPTy-KQJVVHMlQ"},
@@ -441,13 +447,14 @@
       "role": "小红书 10 万粉图文矩阵 AI 博主",
       "is_roundtable": false,
       "tracks": ["OPC 独立开发", "AI 影像与评测"],
-      "platform_keys": ["小红书", "微信公众号", "观猹", "即刻"],
-      "primary_platforms": ["小红书（10万粉矩阵）", "微信公众号", "观猹"],
+      "platform_keys": ["X", "小红书", "微信公众号", "观猹", "即刻"],
+      "primary_platforms": ["X", "小红书（10万粉矩阵）", "微信公众号", "观猹"],
       "copy_handle": "AI金三啊",
       "copy_label": "小红书/公众号：AI金三啊",
       "one_liner": "8 年运营背景的图文流 AI 博主，小红书不露脸矩阵合计约 10 万粉；专注 AI 应用测评、效率工具实操与企业 AI 赋能，观猹学社实战营分享嘉宾。",
       "tags": ["不露脸矩阵", "小红书10万粉", "AI测评", "观猹学社"],
       "links": [
+        {"platform": "X", "label": "X @jinsan_up", "url": "https://x.com/jinsan_up"},
         {"platform": "观猹", "label": "观猹 @jinsan", "url": "https://watcha.cn/@jinsan"},
         {"platform": "专栏", "label": "观猹学社实录", "url": "https://study.watcha.cn/ai-creator/day-1"}
       ]
@@ -459,13 +466,14 @@
       "role": "Yomoa AI 创始人 · 前字节 5 年+ PM",
       "is_roundtable": false,
       "tracks": ["OPC 独立开发", "开源 Skill"],
-      "platform_keys": ["即刻", "抖音", "小红书", "B站", "GitHub", "观猹", "Bonjour", "微信公众号"],
-      "primary_platforms": ["即刻", "抖音", "小红书", "GitHub", "观猹"],
+      "platform_keys": ["X", "即刻", "抖音", "小红书", "B站", "GitHub", "观猹", "Bonjour", "微信公众号"],
+      "primary_platforms": ["X", "即刻", "小红书", "GitHub", "观猹"],
       "copy_handle": "阿囤囤",
       "copy_label": "小红书/公众号：阿囤囤",
-      "one_liner": "前字节跳动 5 年+ PM 专家，裸辞创业打造 Personal AI 键盘 Yomoa AI；主打小白/文科生友好 Vibe Coding，开源爆款封面 Skill atutun-xhs-cover-v2。",
+      "one_liner": "前字节跳动 5 年+ PM 专家，裸辞创业打造 Personal AI 键盘 Yomoa AI；主打小白/文科生友好 Vibe Coding，开源爆款封面 Skill atutun-xhs-cover（458★）。",
       "tags": ["Yomoa AI", "atutun-xhs-cover-v2", "前字节PM", "小白友好"],
       "links": [
+        {"platform": "X", "label": "X @Panggungun24", "url": "https://x.com/Panggungun24"},
         {"platform": "即刻", "label": "即刻", "url": "https://m.okjike.com/users/FD01A2DB-D7C4-42E2-935A-C5BF4FDD237D"},
         {"platform": "Bonjour", "label": "Bonjour", "url": "https://bonjour.bio/gorh69"},
         {"platform": "GitHub", "label": "GitHub @panggungunvibe", "url": "https://github.com/panggungunvibe"},
@@ -501,13 +509,17 @@
       "role": "AIGC 产品经理 · 自媒体博主",
       "is_roundtable": false,
       "tracks": ["OPC 独立开发"],
-      "platform_keys": ["即刻", "小红书", "观猹"],
-      "primary_platforms": ["即刻", "小红书", "观猹生态"],
-      "copy_handle": "水的离子积",
-      "copy_label": "小红书/即刻：水的离子积",
-      "one_liner": "在职 AIGC 产品经理 & 自媒体博主，热衷折腾 AI 小工具、Vibe Coding 个人站点与 MCP 玩法，高频把即刻当朋友圈更新。",
-      "tags": ["AIGC产品", "AI小工具", "Vibe Coding", "即刻"],
+      "platform_keys": ["GitHub", "微信公众号", "即刻", "小红书", "观猹"],
+      "primary_platforms": ["GitHub", "即刻", "小红书", "观猹"],
+      "copy_handle": "水的实践说",
+      "copy_label": "公众号：水的实践说 / 全网：水的离子积",
+      "one_liner": "在职 AIGC 产品经理 & 自媒体博主（公众号「水的实践说」），开源 vibe-resume-skill（117★），1228 黑客松第 2 组三等奖《咩有加班》作者。",
+      "tags": ["咩有加班", "vibe-resume-skill", "AIGC产品", "即刻"],
       "links": [
+        {"platform": "官网", "label": "kw-aigc.cn", "url": "https://kw-aigc.cn"},
+        {"platform": "GitHub", "label": "GitHub @KevinYoung-Kw", "url": "https://github.com/KevinYoung-Kw"},
+        {"platform": "观猹", "label": "观猹 @kw-aigc", "url": "https://watcha.cn/@kw-aigc"},
+        {"platform": "小红书", "label": "小红书", "url": "https://www.xiaohongshu.com/user/profile/642c383e000000001001e9e4"},
         {"platform": "即刻", "label": "即刻", "url": "https://m.okjike.com/users/8f364c22-b979-4519-84e9-5f65d0ba2370"}
       ]
     },
@@ -518,14 +530,15 @@
       "role": "数学系研究生 · 独立开发者",
       "is_roundtable": false,
       "tracks": ["OPC 独立开发"],
-      "platform_keys": ["Bonjour"],
-      "primary_platforms": ["Bonjour 数字名片"],
+      "platform_keys": ["Bonjour", "小红书"],
+      "primary_platforms": ["Bonjour 数字名片", "小红书"],
       "copy_handle": "夏虫与光的对白(Depositing)",
       "copy_label": "Bonjour：夏虫与光的对白",
       "one_liner": "上海杨浦数学系研究生、独立开发者；热衷 Google 黑客松、Vibe Coding 与 Agent Skill 探索。",
       "tags": ["Google黑客松", "Vibe Coding", "独立开发", "上海杨浦"],
       "links": [
-        {"platform": "Bonjour", "label": "Bonjour 数字名片", "url": "https://bonjour.bio/0n3emx"}
+        {"platform": "Bonjour", "label": "Bonjour 数字名片", "url": "https://bonjour.bio/0n3emx"},
+        {"platform": "小红书", "label": "小红书", "url": "https://www.xiaohongshu.com/user/profile/65f70ed8000000000b00f601"}
       ]
     },
     {
@@ -570,13 +583,15 @@
       "role": "近 10 万粉 AI 博主 · 清华小龙虾黑客松一等奖",
       "is_roundtable": false,
       "tracks": ["OPC 独立开发", "开源 Skill", "AI 影像与评测"],
-      "platform_keys": ["小红书", "抖音", "播客", "X", "即刻"],
-      "primary_platforms": ["小红书（近10万粉）", "微信视频号（蔡不菜Caitlyn）", "抖音", "X"],
+      "platform_keys": ["X", "小红书", "GitHub", "抖音", "播客", "即刻"],
+      "primary_platforms": ["X", "小红书（10万粉）", "GitHub", "微信视频号（蔡不菜Caitlyn）"],
       "copy_handle": "蔡不菜（AI版）",
       "copy_label": "小红书：蔡不菜（AI版）",
-      "one_liner": "Vibe Coding 与超级个体实践者；打造出圈项目「人生系统.skill」（CC+Obsidian），凭「AI 剧本杀 DM」拿下清华小龙虾黑客松一等奖，代表作《5 个月涨粉 5 万，AI 自媒体全自动创作 SOP》。",
-      "tags": ["人生系统.skill", "小红书近10万粉", "黑客松一等奖", "超级个体"],
+      "one_liner": "10 万粉 AI 博主、Vibe Coding 与超级个体实践者；开源「人生系统.skill」（cai-life-skill），凭「AI 剧本杀 DM」拿下清华小龙虾黑客松一等奖，1228 与 Esther不二同台分享。",
+      "tags": ["人生系统.skill", "小红书10万粉", "黑客松一等奖", "超级个体"],
       "links": [
+        {"platform": "X", "label": "X @caibucaiAI", "url": "https://x.com/caibucaiAI"},
+        {"platform": "GitHub", "label": "GitHub @caibucaiAI", "url": "https://github.com/caibucaiAI"},
         {"platform": "小红书", "label": "小红书 @蔡不菜（AI版）", "url": "https://www.xiaohongshu.com/user/profile/601ed3b2000000000100a438"},
         {"platform": "抖音", "label": "抖音", "url": "https://m.douyin.com/share/user/MS4wLjABAAAADnxziGHZeaf1Pqfzu1651EGOWZd-0lhKeCLc5IAib64"},
         {"platform": "播客", "label": "真格《此话当真》", "url": "https://www.xiaoyuzhoufm.com/podcast/646f194853a5e5ea1408d97c"}
@@ -608,18 +623,14 @@
       "role": "花衍科技创始人 · 本手册编撰者",
       "is_roundtable": false,
       "tracks": ["OPC 独立开发", "开源 Skill", "社区与投资"],
-      "platform_keys": ["X", "微信公众号", "GitHub", "即刻", "抖音", "小红书"],
-      "primary_platforms": ["X", "微信公众号", "GitHub", "即刻", "抖音"],
-      "copy_handle": "siuser小伟",
-      "copy_label": "公众号/小红书：siuser小伟",
+      "platform_keys": ["X"],
+      "primary_platforms": ["X (@xiaoweiAgents)"],
+      "copy_handle": "@xiaoweiAgents",
+      "copy_label": "X：@xiaoweiAgents",
       "one_liner": "00 后 AI 创业者、花衍科技创始人、「一支烟花 AI 社区」核心管理；深耕多 Agent 实战、出海 SEO 与多场 AI 大会在线复盘手册编撰。",
-      "tags": ["多Agent实战", "OPC Gate", "一支烟花", "大会复盘手册"],
+      "tags": ["多Agent实战", "OPC", "一支烟花", "大会复盘手册"],
       "links": [
-        {"platform": "X", "label": "X @xiaoweiAgents", "url": "https://x.com/xiaoweiAgents"},
-        {"platform": "GitHub", "label": "GitHub @siuserxiaowei", "url": "https://github.com/siuserxiaowei"},
-        {"platform": "即刻", "label": "即刻", "url": "https://m.okjike.com/users/7fce56d8-dff5-45d7-a60b-bd8c1ddfd010"},
-        {"platform": "抖音", "label": "抖音", "url": "https://m.douyin.com/share/user/MS4wLjABAAAAnCSdtdKbPydPcaUk9IK4QVZ_xgJ5dYAqe3VzSdCDnsLCyNO_qyrk4yaYIGkEJ4K4"},
-        {"platform": "官网", "label": "opcgate.com", "url": "https://opcgate.com"}
+        {"platform": "X", "label": "X @xiaoweiAgents", "url": "https://x.com/xiaoweiAgents"}
       ]
     },
     {
@@ -637,7 +648,28 @@
       "tags": ["野生极客老胡", "烛见实验室", "Red Agent Team", "企业Agent落地"],
       "links": [
         {"platform": "官网", "label": "威海AI｜关于老胡", "url": "https://www.unvw.com/about.html"},
-        {"platform": "GitHub", "label": "GitHub @redagentteam", "url": "https://github.com/redagentteam"}
+        {"platform": "GitHub", "label": "GitHub @redagentteam", "url": "https://github.com/redagentteam"},
+        {"platform": "官网", "label": "EvoMap", "url": "https://evomap.ai"}
+      ]
+    },
+    {
+      "id": "bubblebrain",
+      "name": "BubbleBrain",
+      "group_name": "BubbleBrain",
+      "role": "上海算法工程师 · AI 内容创作者 · BB-Video 作者",
+      "is_roundtable": false,
+      "tracks": ["开源 Skill", "AI 影像与评测", "OPC 独立开发"],
+      "platform_keys": ["X", "GitHub", "小红书", "微信公众号"],
+      "primary_platforms": ["X", "GitHub", "小红书", "微信公众号"],
+      "copy_handle": "BubbleBrain",
+      "copy_label": "公众号/小红书：BubbleBrain",
+      "one_liner": "常驻上海的算法工程师与 AI 评测创作者，开源 346★ 纯代码视频 Agent Skill「BB-Video」与双语 AI 知识库 Bubble's Brain；1228 黑客松第 8 组三等奖《谁是卧底·找羊版》核心开发者。",
+      "tags": ["BB-Video", "Bubble's Brain", "纯代码视频", "第8组三等奖"],
+      "links": [
+        {"platform": "X", "label": "X @BubbleBrain", "url": "https://x.com/BubbleBrain"},
+        {"platform": "GitHub", "label": "GitHub @BubbleBrainBB", "url": "https://github.com/BubbleBrainBB"},
+        {"platform": "官网", "label": "bubblenews.today", "url": "https://bubblenews.today/"},
+        {"platform": "小红书", "label": "小红书", "url": "https://www.xiaohongshu.com/user/profile/5cd835d90000000011036beb"}
       ]
     }
   ],
@@ -655,11 +687,11 @@
     {"id": "p-xiaolei", "group_name": "小雷雷雷雷子", "clue": "12-28 下午由 Ai学习的老章邀入群，公开主号名与赛道待补"}
   ],
   "organizers": [
-    {"name": "苏泰宇（demons）", "role": "活动群主 · 豆包工作创作者生态运营"},
-    {"name": "灿", "role": "群管理员 · 创作者邀约对接"},
-    {"name": "差一點小D", "role": "群管理员 · 群公告与现场执行协调"},
-    {"name": "则一", "role": "群管理员 · 场地与活动支持"},
-    {"name": "_vacuum", "role": "现场动线与分组规则支持"},
-    {"name": "fafa", "role": "待确认（主办方工作人员或参会博主）"}
+    {"id": "org-demons", "name": "苏泰宇（demons）", "role": "活动群主 · 豆包工作创作者生态运营"},
+    {"id": "org-can", "name": "灿", "role": "群管理员 · 创作者邀约对接"},
+    {"id": "org-xiaod", "name": "差一點小D", "role": "群管理员 · 群公告与现场执行协调"},
+    {"id": "org-zeyi", "name": "则一", "role": "群管理员 · 场地与活动支持"},
+    {"id": "org-vacuum", "name": "李静雯（_vacuum）", "role": "豆包工作运营 · 现场动线与分组规则支持"},
+    {"id": "org-fafa", "name": "fafa", "role": "待确认（主办方工作人员或参会博主）"}
   ]
 }

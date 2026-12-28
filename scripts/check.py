@@ -39,8 +39,8 @@ def main():
     # 1. JSON validity & counts
     creators_data = json.loads((ROOT / "src/data/creators.json").read_text("utf-8"))
     creators = creators_data["creators"]
-    if len(creators) != 32:
-        errors.append(f"Expected 32 verified creators, got {len(creators)}")
+    if len(creators) != 33:
+        errors.append(f"Expected 33 verified creators, got {len(creators)}")
     rt = [c for c in creators if c.get("is_roundtable")]
     if len(rt) != 5:
         errors.append(f"Expected 5 roundtable guests, got {len(rt)}")

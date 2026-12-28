@@ -1,111 +1,122 @@
 {
-  "version": "v1.2-live-sync",
+  "version": "v2.0-final-awards",
   "submission_form_url": "https://www.doubao.com/share/base/form/shrcna3thX9hTn82VDahmejjq7c",
-  "status_note": "已同步截至 19:30 群内披露的小队分组与拉票作品（第 6 组互动小游戏、第 10 组《一织到底》及《咩有烦恼 · 3D 现场版》）。其余小组提交链接与颁奖结果可随时热更新至本文件。",
+  "status_note": "基于 6 小时完整飞书会议纪要与微信群实况整理：全员以「羊」为主题 100 分钟现场开造，共 11 组（第 1–10 组 + 国王与王后组）参与最终鸡腿牌投票（每人 3 票，不可自投）。",
   "featured_demo": {
-    "badge": "现场实机已收录 · 麦当羊 × 豆包工作",
-    "title": "《咩有烦恼 · 3D 现场版》",
+    "badge": "🏆 全场一等奖 · 最多鸡腿奖（14 票 · 含毕导 1 票）",
+    "title": "第 10 组《一剪到底 / 咩有烦恼》",
     "subtitle": "3D 羊毛毡质感解压剃毛 & 大小同款围巾彩蛋小游戏",
     "image": "assets/photos/demo_mieyoufannao.jpg",
-    "summary": "100 分钟现场 Vibe Build 实机产出：用豆包工作协同收敛完整 PRD、数值与 15 款围巾花色体系，落地 Three.js 3D 羊毛毡呼吸小羊、沿刀口卷毛落篮、电推变调音效、80% 织围巾 + 100% 一大一小同款围巾隐藏彩蛋与 20 秒计时榜。",
-    "highlights": ["Three.js 3D 羊毛毡渲染", "100% 大小同款围巾彩蛋", "15 款围巾图鉴 & 20s 计时榜", "豆包工作协同 PRD 落地"]
+    "summary": "十全十美组（塔塔·TATALAB / chelleli / Bamboo / siuser小伟）100 分钟现场产出：PRD + 设计图交豆包工作半小时出毛毡风首版，落地 Three.js 3D 呼吸小羊、沿刀口卷毛落篮、电推音效、80% 织围巾 + 100% 大小同款围巾彩蛋、15 款围巾图鉴与针织衫拼单裂变玩法，摘得一等奖（安克耳机 + 豆包工作年费会员 + 奖牌）。",
+    "highlights": ["14 票全场最高", "3D 羊毛毡解压剃毛", "100% 大小同款围巾彩蛋", "针织衫拼单裂变闭环"]
   },
   "slots": [
     {
-      "id": "G01",
-      "team": "第 01 组",
-      "status": "team-confirmed",
-      "title": "1 号牌小队 · 路演作品待补链",
-      "members": "李祥瑞 等",
-      "summary": "已完成抽卡组队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
+      "id": "G10",
+      "team": "第 10 组 · 十全十美组",
+      "status": "winner-1",
+      "award": "🏆 一等奖 · 14 票",
+      "title": "《一剪到底 / 咩有烦恼》（3D 解压剃羊毛）",
+      "members": "塔塔·TATALAB · chelleli · Bamboo · siuser小伟",
+      "summary": "对标解压修马蹄/捏捏视频，鼠标推子剃羊毛织围巾 + 100% 同款围巾彩蛋 + 针织衫拼单盲盒裂变；获毕导 1 票与全场最高 14 票，奖品为安克耳机 + 豆包工作年费会员 + 奖牌。",
+      "image": "assets/photos/demo_mieyoufannao.jpg"
     },
     {
-      "id": "G02",
-      "team": "第 02 组",
-      "status": "team-confirmed",
-      "title": "2 号牌小队 · 路演作品待补链",
-      "members": "so 等",
-      "summary": "已完成抽卡组队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
-    },
-    {
-      "id": "G03",
-      "team": "第 03 组",
-      "status": "team-confirmed",
-      "title": "3 号牌小队 · 路演作品待补链",
-      "members": "图图Elle 等",
-      "summary": "已完成抽卡组队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
-    },
-    {
-      "id": "G04",
-      "team": "第 04 组",
-      "status": "team-confirmed",
-      "title": "4 号牌小队 · 路演作品待补链",
-      "members": "小雨 等",
-      "summary": "已完成抽卡组队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
+      "id": "G-KING",
+      "team": "国王与王后组（花色组）",
+      "status": "winner-2",
+      "award": "🥈 二等奖 · 12 票",
+      "title": "《豆姐星球 · 斗显神通小镇》",
+      "members": "苍何 · 梁金鑫（梁狗蛋） · Sherry小水 · 阿囤囤",
+      "summary": "3D 互动麦当劳小镇 + 摩天轮，融入 Seed 2.6 案例、韭菜羊哲学与搭建者彩蛋；终极彩蛋用麦当劳杯盖黑胶唱片机展开致敬信：「所有轻巧的绽放，都曾历经千百次笨拙的尝试」。每人获安克录音豆。"
     },
     {
       "id": "G05",
       "team": "第 05 组",
-      "status": "team-confirmed",
-      "title": "5 号牌小队 · 路演作品待补链",
-      "members": "Ai学习的老章 等",
-      "summary": "已完成抽卡组队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
+      "status": "winner-2",
+      "award": "🥈 二等奖 · 12 票",
+      "title": "《偷啃羊毛》（谐音无限 Token）",
+      "members": "Ai学习的老章 · Allen（木马人） · 小雨 · 小雷雷雷雷子 等",
+      "summary": "呼应活动名「无限偷啃」，100 分钟双线做出 Q 版麦当劳风 + 炫技风两款网页游戏与豆包短剧工作台，内置防假优惠真薅羊毛提示与豆包 Audio 音效。每人获安克录音豆。"
+    },
+    {
+      "id": "G08",
+      "team": "第 08 组 · 一起发财组合",
+      "status": "winner-3",
+      "award": "🥉 三等奖 · 9 票",
+      "title": "《谁是卧底·找羊版》+ 连连看 + 代码《三阳开泰》",
+      "members": "刘聪NLP · 雪佬AI边界 · BubbleBrain · H💭",
+      "summary": "聚会找卧底（4–12 人防偷看传手机）+ 单人眼力羊群找狼 + 羊羊连连看 + 纯代码生成的《三阳开泰》祝福视频，每人获 WACOOL 全键盘。",
+      "url": "https://qxs9ymhwwgc.doubao.link/app/app_17mvhh39m8j",
+      "image": "assets/photos/demo_group8_facai.jpg"
+    },
+    {
+      "id": "G02",
+      "team": "第 02 组",
+      "status": "winner-3",
+      "award": "🥉 三等奖 · 7 票",
+      "title": "《咩有加班（Farewell 加班）》",
+      "members": "水的离子积 · so 等",
+      "summary": "Three.js + Rapier 3D 办公室整活游戏（含毕导 1 票，并列第 5 名）：化身六种羊创飞喊「再改最后一版」的领导，闯总经理室、财务室抢年终奖与年会厅掀桌；全音效由豆包 Seed Audio 1.5 生成。",
+      "url": "https://www.kw-aigc.cn/projects/mie-you-jiaban/",
+      "image": "assets/photos/demo_mieyoujiaban.jpg"
     },
     {
       "id": "G06",
       "team": "第 06 组",
-      "status": "announced",
-      "title": "6 号互动小游戏（已提交并群内拉票）",
-      "members": "李守一 Demon · Allen丁翔 · Mia🌟 等",
-      "summary": "19:19 在群内率先放出实机演示视频与预览图并完成官方提报，主打轻快上头的互动小游戏体验。"
+      "status": "winner-3",
+      "award": "🥉 三等奖 · 7 票",
+      "title": "《豆包羊跳一跳》",
+      "members": "Allen丁翔 · 李守一 Demon · Mia🌟 等",
+      "summary": "并列第 5 名：融入麦当劳薯条/可乐/鸡块的羊主题三车道无限跑酷小游戏，支持左右变道、上滑跳跃与集鸡块变身，进隧道弹幕刷屏，演示冲到 16,000+ 分。",
+      "url": "https://fwshpoahfo.doubao.link/app/app_17mvmw5q1cq",
+      "image": "assets/photos/demo_doubaoyang_jump.jpg"
+    },
+    {
+      "id": "G01",
+      "team": "第 01 组",
+      "status": "presented",
+      "award": "5 票 · 硬件互动",
+      "title": "《凭空画，AI 一剪一剪剪出羊》",
+      "members": "胡宏基（老胡） · Esther不二 · 李祥瑞 等",
+      "summary": "全场唯一调用物理摄像头追踪手势的组别：抬手凌空画羊、手落即剪，程序化生成陕北/蔚县/扬州等六大非遗剪纸流派与豆包工作语音祝福。",
+      "image": "assets/photos/demo_yangyang_jianzhi.jpg"
+    },
+    {
+      "id": "G03",
+      "team": "第 03 组 · 教育学三班",
+      "status": "presented",
+      "award": "5 票 · 爆款互动",
+      "title": "《羊村高考》",
+      "members": "图图Elle 等",
+      "summary": "中华羊文化互动闯关（「偏旁组羊」+「羊词雷达」），现场拉 Esther不二（90 分）与特邀嘉宾毕导（秒答「替罪羊」100% 满分）上台实测，节目效果炸裂全场。"
     },
     {
       "id": "G07",
       "team": "第 07 组",
-      "status": "team-confirmed",
-      "title": "7 号牌小队 · 路演作品待补链",
-      "members": "野生杀妹 · 金三 等",
-      "summary": "已完成抽卡组队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
-    },
-    {
-      "id": "G08",
-      "team": "第 08 组",
-      "status": "team-confirmed",
-      "title": "8 号牌小队 · 路演作品待补链",
-      "members": "雪佬AI边界 · 刘聪NLP · H💭 等",
-      "summary": "已完成抽卡组队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
+      "status": "presented",
+      "award": "3 票 · AI 动画",
+      "title": "羊年燃向短片《懒天》（咩咩破界）",
+      "members": "泛函 · 野生杀妹 · 金三 等",
+      "summary": "用豆包工作 Seedance 生成热血二创动画：懒羊羊变身「懒天」击败「生活、加班、裁员」三大恶魔反派，自然植入豆包工作长程任务与云电脑能力。"
     },
     {
       "id": "G09",
       "team": "第 09 组",
-      "status": "live-pending",
-      "title": "9 号牌小队 · 路演作品待收录",
+      "status": "presented",
+      "award": "工具双应用",
+      "title": "《懒羊羊》飞书应用 + 《涮羊肉》创业避坑",
       "members": "9 号牌小队",
-      "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"
+      "summary": "在职/创业双模式工具：《懒羊羊》用飞书机器人薅公司年假与学习金并生成甩锅话术；《涮羊肉》基于 3 万字创业复盘，20 分钟语音出避坑报告。"
     },
     {
-      "id": "G10",
-      "team": "第 10 组",
-      "status": "announced",
-      "title": "《一织到底》（已发图拉票）",
-      "members": "塔塔·TATALAB · Bamboo · chelleli 等",
-      "summary": "19:17 塔塔在群内首发作品海报与界面预览拉票，凭借高完成度与趣味玩法收获群友刷屏点赞。"
-    },
-    {
-      "id": "G11",
-      "team": "第 11 组",
+      "id": "G04",
+      "team": "第 04 组",
       "status": "live-pending",
-      "title": "11 号牌小队 · 路演作品待收录",
-      "members": "11 号牌小队",
-      "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"
-    },
-    {
-      "id": "G12",
-      "team": "第 12 组",
-      "status": "team-confirmed",
-      "title": "国王/皇后队 · 路演作品待补链",
-      "members": "Sherry小水 · 阿囤囤 等",
-      "summary": "两国王 + 两皇后配对小队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
+      "award": "待补充展示",
+      "title": "4 号牌小队（现场跳过展示）",
+      "members": "4 号牌小队",
+      "summary": "现场投票环节因调试未完成跳过路演展示，欢迎小队成员后续在 GitHub Issue 补充完整作品与体验链接。"
     }
   ]
 }

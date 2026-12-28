@@ -126,10 +126,13 @@ def render_pending(pending):
 
 
 def render_organizers(organizers):
-    return "\n".join(
-        f'<div class="organizer-item"><strong>{esc(x["name"])}</strong><span>{esc(x["role"])}</span></div>'
-        for x in organizers
-    )
+    out = []
+    for x in organizers:
+        av = render_avatar(x.get("id", ""), x["name"], "avatar-sm", 36)
+        out.append(
+            f'<div class="organizer-item">{av}<div class="pending-text"><strong>{esc(x["name"])}</strong><span>{esc(x["role"])}</span></div></div>'
+        )
+    return "\n".join(out)
 
 
 def render_skills(skills):
@@ -243,6 +246,48 @@ def render_timeline(timeline):
     )
 
 
+def render_recap_roundtable(items):
+    return "\n".join(
+        f"""<article class="recap-card">
+  <div class="recap-card-head">
+    <strong>{esc(x["speaker"])}</strong>
+    <span class="recap-tagline">{esc(x["tagline"])}</span>
+  </div>
+  <p class="recap-desc">{esc(x["point"])}</p>
+  <blockquote class="recap-quote">「{esc(x["quote"])}」</blockquote>
+</article>"""
+        for x in items
+    )
+
+
+def render_recap_openmic(items):
+    return "\n".join(
+        f"""<article class="openmic-card">
+  <div class="openmic-top">
+    <span class="skill-id">开放麦 #{esc(x["index"])}</span>
+    <span class="openmic-metric">{esc(x["metric"])}</span>
+  </div>
+  <h4>{esc(x["title"])}</h4>
+  <p class="skill-author">讲者：{esc(x["speaker"])}</p>
+  <p class="recap-desc">{esc(x["summary"])}</p>
+</article>"""
+        for x in items
+    )
+
+
+def render_recap_insights(items):
+    return "\n".join(
+        f"""<article class="insight-item">
+  <span class="insight-num">{esc(x["num"])}</span>
+  <div>
+    <strong>{esc(x["title"])}</strong>
+    <p>{esc(x["desc"])}</p>
+  </div>
+</article>"""
+        for x in items
+    )
+
+
 def render_featured_demo(featured):
     if not featured:
         return ""
@@ -264,21 +309,23 @@ def render_demos(slots):
     out = []
     for d in slots:
         status = d.get("status", "live-pending")
-        extra_cls = " demo-slot-live" if status == "announced" else (" demo-slot-team" if status == "team-confirmed" else "")
-        badge = (
-            '<span class="demo-pill demo-pill-live">已拉票</span>'
-            if status == "announced"
-            else ('<span class="demo-pill">已组队</span>' if status == "team-confirmed" else '<span class="demo-pill">待收录</span>')
-        )
+        is_winner = status.startswith("winner-")
+        extra_cls = f" demo-slot-{status}" if is_winner else (" demo-slot-team" if status == "presented" else "")
+        award_txt = d.get("award") or ("已拉票" if status == "announced" else "待收录")
+        pill_cls = "demo-pill demo-pill-live" if is_winner else "demo-pill"
+        play_btn = ""
+        if d.get("url"):
+            play_btn = f'<div class="demo-slot-actions"><a class="link-chip" href="{esc(d["url"])}" target="_blank" rel="noopener noreferrer">在线试玩 Demo ↗</a></div>'
         out.append(
             f"""<article class="demo-slot{extra_cls}">
   <div class="demo-slot-top">
     <span class="demo-slot-id">{esc(d["id"])} · {esc(d["team"])}</span>
-    {badge}
+    <span class="{pill_cls}">{esc(award_txt)}</span>
   </div>
   <strong>{esc(d["title"])}</strong>
   <div class="demo-slot-members">{esc(d["members"])}</div>
   <p>{esc(d["summary"])}</p>
+  {play_btn}
 </article>"""
         )
     return "\n".join(out)
@@ -356,12 +403,16 @@ def main():
     schedule_data = json.loads((DATA / "schedule.json").read_text("utf-8"))
     demos_data = json.loads((DATA / "demos.json").read_text("utf-8"))
     photos_data = json.loads((DATA / "photos.json").read_text("utf-8"))
+    recap_data = json.loads((DATA / "recap.json").read_text("utf-8"))
 
     template = (SRC / "template.html").read_text("utf-8")
     creators = creators_data["creators"]
 
     replacements = {
         "<!--BUILD:ROUNDTABLE_SSR-->": render_roundtable(creators),
+        "<!--BUILD:RECAP_ROUNDTABLE_SSR-->": render_recap_roundtable(recap_data["roundtable"]),
+        "<!--BUILD:RECAP_OPENMIC_SSR-->": render_recap_openmic(recap_data["open_mic"]),
+        "<!--BUILD:RECAP_INSIGHTS_SSR-->": render_recap_insights(recap_data["insights"]),
         "<!--BUILD:CREATORS_SSR-->": render_creators(creators),
         "<!--BUILD:PENDING_SSR-->": render_pending(creators_data["pending_onsite"]),
         "<!--BUILD:ORGANIZERS_SSR-->": render_organizers(creators_data["organizers"]),

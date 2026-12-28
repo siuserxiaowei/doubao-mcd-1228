@@ -985,7 +985,8 @@ html[data-grid="off"] .ambient-glow {
   border: 1px solid var(--border);
 }
 
-.pending-item {
+.pending-item,
+.organizer-item {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -1454,15 +1455,177 @@ html[data-grid="off"] .ambient-glow {
   color: var(--text-muted);
 }
 
-.demo-slot-live {
+.demo-slot-live,
+.demo-slot-winner-1,
+.demo-slot-winner-2,
+.demo-slot-winner-3 {
   border-style: solid;
   border-color: var(--border-strong);
   background: var(--bg-elev);
 }
 
+.demo-slot-winner-1 {
+  border-width: 1.5px;
+  box-shadow: 0 0 0 1px var(--accent-soft);
+}
+
 .demo-slot-team {
   border-style: solid;
   border-color: var(--border);
+}
+
+.demo-slot {
+  display: flex;
+  flex-direction: column;
+}
+
+.demo-slot p {
+  flex: 1;
+}
+
+.demo-slot-actions {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+/* 6-Hour Minutes Recap Section */
+.recap-subhead {
+  margin: 34px 0 16px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.recap-subhead:first-of-type {
+  margin-top: 0;
+}
+
+.recap-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.recap-card {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+}
+
+.recap-card-head strong {
+  display: block;
+  font-size: 14.5px;
+  margin-bottom: 4px;
+}
+
+.recap-tagline {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1.4;
+}
+
+.recap-desc {
+  margin: 10px 0 12px;
+  font-size: 12.8px;
+  line-height: 1.62;
+  color: var(--text-muted);
+  flex: 1;
+}
+
+.recap-quote {
+  margin: 0;
+  padding: 8px 10px;
+  border-left: 2px solid var(--accent);
+  background: var(--bg-subtle);
+  border-radius: 0 6px 6px 0;
+  font-size: 12px;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.openmic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.openmic-card {
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  display: flex;
+  flex-direction: column;
+}
+
+.openmic-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.openmic-metric {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--success);
+  background: var(--success-soft);
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+
+.openmic-card h4 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.insight-item {
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.insight-num {
+  font-family: ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.insight-item strong {
+  display: block;
+  font-size: 13.5px;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+
+.insight-item p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--text-muted);
 }
 
 .status-badge {
@@ -1497,14 +1660,15 @@ html[data-grid="off"] .ambient-glow {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  flex-wrap: wrap;
+  gap: 6px 8px;
   font-size: 11.5px;
   color: var(--text-dim);
   margin-bottom: 8px;
 }
 
 .demo-slot-id {
-  white-space: nowrap;
+  min-width: 0;
   font-weight: 600;
 }
 
@@ -1608,7 +1772,9 @@ html[data-grid="off"] .ambient-glow {
 
 /* Responsive Breakpoints */
 @media (max-width: 1080px) {
-  .roundtable-grid {
+  .roundtable-grid,
+  .recap-grid,
+  .insights-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .creator-grid,
@@ -1678,6 +1844,9 @@ html[data-grid="off"] .ambient-glow {
     padding: 48px 0;
   }
   .roundtable-grid,
+  .recap-grid,
+  .openmic-grid,
+  .insights-grid,
   .creator-grid,
   .skills-grid,
   .products-grid,
@@ -1696,9 +1865,6 @@ html[data-grid="off"] .ambient-glow {
     width: 36px;
     height: 36px;
     font-size: 20px;
-  }
-  .demos-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .search-row {
     flex-wrap: wrap;

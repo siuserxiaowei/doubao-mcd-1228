@@ -1,6 +1,6 @@
 {
   "album_url": "https://m.alltuu.com/album/9fd2d35baaebb64affd5345c80ef92b9/?from=qrCode&menu=live",
-  "note": "收录 7 张高清实拍与现场作品实机图（5 张官方布置/伴手礼 + 1 张现场抽卡分组实拍 + 1 张 3D 现场 Demo 实机图）+ 1 张喔图实时云相册直达卡。",
+  "note": "收录 11 张高清本地实拍与现场可玩 Demo 实机图（5 张官方布置/伴手礼 + 1 张现场抽卡分组实拍 + 5 张黑客松作品实机图）+ 1 张喔图实时云相册直达卡，共 12 宫格对称画廊，支持全屏灯箱浏览。",
   "photos": [
     {
       "id": "venue_standees",
@@ -47,9 +47,37 @@
     {
       "id": "demo_mieyoufannao",
       "file": "assets/photos/demo_mieyoufannao.jpg",
-      "title": "《咩有烦恼 · 3D 现场版》实机预览",
-      "caption": "麦当羊 × 豆包工作 100 分钟现场作品：Three.js 3D 羊毛毡解压剃毛织围巾小游戏。",
-      "tag": "现场 Demo"
+      "title": "一等奖 · 第 10 组《一剪到底 / 咩有烦恼》",
+      "caption": "14 票全场最高（含毕导 1 票）：3D 羊毛毡解压剃毛 + 100% 大小同款围巾彩蛋 + 15 款围巾图鉴。",
+      "tag": "一等奖 Demo"
+    },
+    {
+      "id": "demo_group8_facai",
+      "file": "assets/photos/demo_group8_facai.jpg",
+      "title": "三等奖 · 第 8 组《谁是卧底·找羊版》",
+      "caption": "9 票（刘聪NLP / 雪佬AI边界 / BubbleBrain / H💭）：聚会找卧底 + 单人羊群找狼 + 纯代码《三阳开泰》。",
+      "tag": "三等奖 Demo"
+    },
+    {
+      "id": "demo_mieyoujiaban",
+      "file": "assets/photos/demo_mieyoujiaban.jpg",
+      "title": "三等奖 · 第 2 组《咩有加班》",
+      "caption": "7 票并列第 5（含毕导 1 票，水的离子积 / so 等）：Three.js 3D 办公室化身六种羊创飞领导、逼批假条。",
+      "tag": "三等奖 Demo"
+    },
+    {
+      "id": "demo_doubaoyang_jump",
+      "file": "assets/photos/demo_doubaoyang_jump.jpg",
+      "title": "三等奖 · 第 6 组《豆包羊跳一跳》",
+      "caption": "7 票并列第 5（Allen丁翔 / 李守一 Demon / Mia🌟）：麦当劳薯条可乐元素三车道跑酷，集鸡块变身。",
+      "tag": "三等奖 Demo"
+    },
+    {
+      "id": "demo_yangyang_jianzhi",
+      "file": "assets/photos/demo_yangyang_jianzhi.jpg",
+      "title": "第 1 组《凭空画，AI 一剪一剪剪出羊》",
+      "caption": "5 票（胡宏基 / Esther不二 / 李祥瑞等）：全场唯一调用摄像头识别手势剪非遗六大流派窗花。",
+      "tag": "硬件互动 Demo"
     }
   ]
 }
