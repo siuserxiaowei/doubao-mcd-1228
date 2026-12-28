@@ -621,16 +621,16 @@
     }
   ],
   "pending_onsite": [
-    {"group_name": "瑾岩（阿囤囤）", "clue": "阿囤囤 / Yomoa AI 团队成员（共用主品牌矩阵），个人独立号待确认"},
-    {"group_name": "小雨", "clue": "观猹「猹客行」关联 AI 博主，现场参与抽卡组队，公开主号名待补"},
-    {"group_name": "太阳君", "clue": "参会博主，公网重名噪声高，公开主阵地与 Handle 待补"},
-    {"group_name": "我爸让我把网名改成甜菜", "clue": "活跃于 AI 博主群，公开主号名与微信昵称大概率不同，待补"},
-    {"group_name": "Mia🌟", "clue": "社群强链接节点（邀入林月半子与夏虫），通用英文名待补公开主号"},
-    {"group_name": "chelleli（HayleyChe）", "clue": "东南亚品牌出海背景，现场与 Bamboo 组 10 号队，公开主号待补"},
-    {"group_name": "JeffYang_", "clue": "12-28 扫码入群，通用英文名待补公开主号与赛道标签"},
-    {"group_name": "Turing", "clue": "由管理员邀入，AI 圈高频通用英文名，待补公开主号"},
-    {"group_name": "so", "clue": "现场寻 2 号队友的参会嘉宾，极短昵称公网无索引，待补"},
-    {"group_name": "H💭", "clue": "参会成员，单字母昵称公网无索引，待补"}
+    {"id": "p-jinyan", "group_name": "瑾岩（阿囤囤）", "clue": "阿囤囤 / Yomoa AI 团队成员（共用主品牌矩阵），个人独立号待确认"},
+    {"id": "p-xiaoyu", "group_name": "小雨", "clue": "观猹「猹客行」关联 AI 博主，现场参与抽卡组队，公开主号名待补"},
+    {"id": "p-taiyangjun", "group_name": "太阳君", "clue": "参会博主，公网重名噪声高，公开主阵地与 Handle 待补"},
+    {"id": "p-tiancai", "group_name": "我爸让我把网名改成甜菜", "clue": "活跃于 AI 博主群，公开主号名与微信昵称大概率不同，待补"},
+    {"id": "p-mia", "group_name": "Mia🌟", "clue": "社群强链接节点（邀入林月半子与夏虫），通用英文名待补公开主号"},
+    {"id": "p-hayley", "group_name": "chelleli（HayleyChe）", "clue": "东南亚品牌出海背景，现场与 Bamboo 组 10 号队，公开主号待补"},
+    {"id": "p-jeffyang", "group_name": "JeffYang_", "clue": "12-28 扫码入群，通用英文名待补公开主号与赛道标签"},
+    {"id": "p-turing", "group_name": "Turing", "clue": "由管理员邀入，AI 圈高频通用英文名，待补公开主号"},
+    {"id": "p-so", "group_name": "so", "clue": "现场寻 2 号队友的参会嘉宾，极短昵称公网无索引，待补"},
+    {"id": "p-h", "group_name": "H💭", "clue": "参会成员，单字母昵称公网无索引，待补"}
   ],
   "organizers": [
     {"name": "苏泰宇（demons）", "role": "活动群主 · 豆包工作创作者生态运营"},

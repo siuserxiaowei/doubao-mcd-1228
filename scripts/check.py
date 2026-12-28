@@ -75,10 +75,18 @@ def main():
         if 'rel="noopener noreferrer"' not in tag:
             errors.append(f"External link missing rel='noopener noreferrer': {tag[:100]}")
 
-    # 4. Inline SVG count
+    # 4. Inline SVG count & local avatar asset integrity
     svg_count = len(re.findall(r"<svg\b", html_text))
     if svg_count < 2:
         errors.append(f"Expected >= 2 inline SVG charts, found {svg_count}")
+
+    av_refs = sorted(set(re.findall(r'assets/avatars/[A-Za-z0-9_.-]+', html_text)))
+    for ref in av_refs:
+        fp = ROOT / ref
+        if not fp.exists() or fp.stat().st_size < 500:
+            errors.append(f"Missing or corrupt avatar asset: {ref}")
+    if "wx.qlogo.cn" in html_text or "mmhead" in html_text:
+        errors.append("Hotlinked WeChat avatar URL found in index.html; must use local assets/avatars/")
 
     # 5. JS syntax check via node
     for js_file in [ROOT / "app.js", ROOT / "data.js"]:

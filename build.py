@@ -15,6 +15,17 @@ def esc(s: str) -> str:
     return html.escape(str(s or ""), quote=True)
 
 
+def render_avatar(slug: str, name: str, cls: str = "avatar-card", size: int = 46) -> str:
+    av_path = ROOT / "assets" / "avatars" / f"{slug}.jpg"
+    if av_path.exists() and av_path.stat().st_size > 500:
+        return (
+            f'<img class="avatar {cls}" src="assets/avatars/{esc(slug)}.jpg" '
+            f'alt="{esc(name)}" width="{size}" height="{size}" loading="lazy" decoding="async">'
+        )
+    initial = (name or "?")[0]
+    return f'<span class="avatar avatar-fallback {cls}" aria-hidden="true">{esc(initial)}</span>'
+
+
 def render_roundtable(creators):
     out = []
     for idx, c in enumerate([x for x in creators if x.get("is_roundtable")], 1):
@@ -28,11 +39,17 @@ def render_roundtable(creators):
                 f'<button type="button" class="copy-chip" data-copy="{esc(c["copy_handle"])}" data-copy-label="{esc(c.get("copy_label", c["copy_handle"]))}">复制公众号</button>'
             )
         alias_line = f'群名：{c["group_name"]}' if c["group_name"] != c["name"] else "圆桌联创嘉宾"
+        av = render_avatar(c["id"], c["name"], "avatar-rt", 44)
         out.append(
             f"""<article class="rt-card">
   <span class="rt-badge">圆桌 #{idx:02d}</span>
-  <h3 class="rt-name">{esc(c["name"])}</h3>
-  <p class="rt-alias">{esc(alias_line)}</p>
+  <div class="rt-head">
+    {av}
+    <div>
+      <h3 class="rt-name">{esc(c["name"])}</h3>
+      <p class="rt-alias">{esc(alias_line)}</p>
+    </div>
+  </div>
   <p class="rt-bio">{esc(c["one_liner"])}</p>
   <div class="rt-links">{"".join(links_html)}</div>
 </article>"""
@@ -76,12 +93,16 @@ def render_creators(creators):
             if c["group_name"] != c["name"]
             else ""
         )
+        av = render_avatar(c["id"], c["name"], "avatar-card", 46)
         out.append(
             f"""<article class="creator-card" data-id="{esc(c["id"])}" data-tracks="{esc(tracks_attr)}" data-platforms="{esc(plats_attr)}" data-search="{esc(search_blob)}">
   <div class="card-top">
-    <div>
-      <h3 class="card-name">{esc(c["name"])}</h3>
-      {group_tag}
+    <div class="card-identity">
+      {av}
+      <div class="card-name-wrap">
+        <h3 class="card-name">{esc(c["name"])}</h3>
+        {group_tag}
+      </div>
     </div>
     <button type="button" class="met-btn" aria-pressed="false">+ 互关打卡</button>
   </div>
@@ -95,10 +116,13 @@ def render_creators(creators):
 
 
 def render_pending(pending):
-    return "\n".join(
-        f'<div class="pending-item"><strong>{esc(x["group_name"])}</strong><span>{esc(x["clue"])}</span></div>'
-        for x in pending
-    )
+    out = []
+    for x in pending:
+        av = render_avatar(x.get("id", ""), x["group_name"], "avatar-sm", 36)
+        out.append(
+            f'<div class="pending-item">{av}<div class="pending-text"><strong>{esc(x["group_name"])}</strong><span>{esc(x["clue"])}</span></div></div>'
+        )
+    return "\n".join(out)
 
 
 def render_organizers(organizers):
