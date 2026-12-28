@@ -1,0 +1,18 @@
+{
+  "version": "v1.0-pre-demo",
+  "status_note": "16:40 开造、18:30 现场 12 组展示结束后，直接向本文件填入作品名、队名与链接并重跑 python3 build.py，即刻自动渲染完整 Demo 展示墙。",
+  "slots": [
+    {"id": "G01", "team": "第 01 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "1 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
+    {"id": "G02", "team": "第 02 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "2 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
+    {"id": "G03", "team": "第 03 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "3 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
+    {"id": "G04", "team": "第 04 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "4 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
+    {"id": "G05", "team": "第 05 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "5 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
+    {"id": "G06", "team": "第 06 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "6 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
+    {"id": "G07", "team": "第 07 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "7 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
+    {"id": "G08", "team": "第 08 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "8 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
+    {"id": "G09", "team": "第 09 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "9 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
+    {"id": "G10", "team": "第 10 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "10 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
+    {"id": "G11", "team": "第 11 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "11 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
+    {"id": "G12", "team": "第 12 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "国王 / 皇后小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"}
+  ]
+}

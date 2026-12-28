@@ -1,0 +1,319 @@
+#!/usr/bin/env python3
+"""Zero-dependency static builder: src/ -> root index.html, styles.css, app.js, data.js."""
+import html
+import json
+import shutil
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+SRC = ROOT / "src"
+DATA = SRC / "data"
+
+
+def esc(s: str) -> str:
+    return html.escape(str(s or ""), quote=True)
+
+
+def render_roundtable(creators):
+    out = []
+    for idx, c in enumerate([x for x in creators if x.get("is_roundtable")], 1):
+        links_html = []
+        for lk in c.get("links", [])[:3]:
+            links_html.append(
+                f'<a class="link-chip" href="{esc(lk["url"])}" target="_blank" rel="noopener noreferrer">{esc(lk["label"])} ↗</a>'
+            )
+        if c.get("copy_handle"):
+            links_html.append(
+                f'<button type="button" class="copy-chip" data-copy="{esc(c["copy_handle"])}" data-copy-label="{esc(c.get("copy_label", c["copy_handle"]))}">复制公众号</button>'
+            )
+        alias_line = f'群名：{c["group_name"]}' if c["group_name"] != c["name"] else "圆桌联创嘉宾"
+        out.append(
+            f"""<article class="rt-card">
+  <span class="rt-badge">圆桌 #{idx:02d}</span>
+  <h3 class="rt-name">{esc(c["name"])}</h3>
+  <p class="rt-alias">{esc(alias_line)}</p>
+  <p class="rt-bio">{esc(c["one_liner"])}</p>
+  <div class="rt-links">{"".join(links_html)}</div>
+</article>"""
+        )
+    return "\n".join(out)
+
+
+def render_creators(creators):
+    out = []
+    for c in creators:
+        search_blob = " ".join(
+            [
+                c["name"],
+                c["group_name"],
+                c["role"],
+                c["one_liner"],
+                " ".join(c.get("tags", [])),
+                " ".join(c.get("platform_keys", [])),
+                " ".join(c.get("primary_platforms", [])),
+                c.get("copy_handle", ""),
+            ]
+        )
+        tracks_attr = "|".join(c.get("tracks", []))
+        plats_attr = "|".join(c.get("platform_keys", []))
+
+        plat_chips = "".join(
+            f'<span class="platform-chip">{esc(p)}</span>' for p in c.get("primary_platforms", [])[:4]
+        )
+        action_chips = []
+        for lk in c.get("links", []):
+            action_chips.append(
+                f'<a class="link-chip" href="{esc(lk["url"])}" target="_blank" rel="noopener noreferrer">{esc(lk["label"])} ↗</a>'
+            )
+        if c.get("copy_handle"):
+            action_chips.append(
+                f'<button type="button" class="copy-chip" data-copy="{esc(c["copy_handle"])}" data-copy-label="{esc(c.get("copy_label", c["copy_handle"]))}">复制：{esc(c["copy_handle"])}</button>'
+            )
+
+        group_tag = (
+            f'<span class="card-group-tag">群昵称：{esc(c["group_name"])}</span>'
+            if c["group_name"] != c["name"]
+            else ""
+        )
+        out.append(
+            f"""<article class="creator-card" data-id="{esc(c["id"])}" data-tracks="{esc(tracks_attr)}" data-platforms="{esc(plats_attr)}" data-search="{esc(search_blob)}">
+  <div class="card-top">
+    <div>
+      <h3 class="card-name">{esc(c["name"])}</h3>
+      {group_tag}
+    </div>
+    <button type="button" class="met-btn" aria-pressed="false">+ 互关打卡</button>
+  </div>
+  <p class="card-role">{esc(c["role"])}</p>
+  <p class="card-bio">{esc(c["one_liner"])}</p>
+  <div class="card-platforms">{plat_chips}</div>
+  <div class="card-actions">{"".join(action_chips)}</div>
+</article>"""
+        )
+    return "\n".join(out)
+
+
+def render_pending(pending):
+    return "\n".join(
+        f'<div class="pending-item"><strong>{esc(x["group_name"])}</strong><span>{esc(x["clue"])}</span></div>'
+        for x in pending
+    )
+
+
+def render_organizers(organizers):
+    return "\n".join(
+        f'<div class="organizer-item"><strong>{esc(x["name"])}</strong><span>{esc(x["role"])}</span></div>'
+        for x in organizers
+    )
+
+
+def render_skills(skills):
+    out = []
+    for s in skills:
+        out.append(
+            f"""<article class="skill-card">
+  <div class="skill-head">
+    <span class="skill-id">{esc(s["id"])}</span>
+    <span class="skill-cat">{esc(s["category"])}</span>
+  </div>
+  <h3>{esc(s["name"])}</h3>
+  <p class="skill-author">作者：{esc(s["author"])}</p>
+  <p class="skill-desc">{esc(s["summary"])}</p>
+  <div class="card-actions">
+    <a class="link-chip" href="{esc(s["url"])}" target="_blank" rel="noopener noreferrer">直达项目 ↗</a>
+    <button type="button" class="copy-chip" data-copy="{esc(s["repo"])}" data-copy-label="{esc(s["name"])} 仓库地址">复制链接</button>
+  </div>
+</article>"""
+        )
+    return "\n".join(out)
+
+
+def render_products(products):
+    out = []
+    for p in products:
+        out.append(
+            f"""<article class="product-card">
+  <div class="skill-head">
+    <span class="skill-id">{esc(p["kind"])}</span>
+  </div>
+  <h3>{esc(p["name"])}</h3>
+  <p class="skill-author">主理人：{esc(p["owner"])}</p>
+  <p class="skill-desc">{esc(p["summary"])}</p>
+  <div class="card-actions">
+    <a class="link-chip" href="{esc(p["url"])}" target="_blank" rel="noopener noreferrer">访问主页 ↗</a>
+  </div>
+</article>"""
+        )
+    return "\n".join(out)
+
+
+def render_kit(share_kit):
+    boost_li = "".join(
+        f'<li><strong>{esc(b["channel"])}</strong>：{esc(b["support"])}（{esc(b["note"])}）</li>'
+        for b in share_kit["boost_rules"]
+    )
+    spots_li = "".join(f"<li>{esc(sp)}</li>" for sp in share_kit["photo_spots"])
+    return f"""<article class="kit-card">
+  <h3>必带话题与一键入口</h3>
+  <div class="hashtag-box">
+    <span>{esc(share_kit["hashtags"])}</span>
+    <button type="button" class="copy-chip" data-copy="{esc(share_kit["hashtags"])}" data-copy-label="活动话题标签">复制话题</button>
+  </div>
+  <div class="card-actions">
+    <a class="link-chip" href="{esc(share_kit["official_guide"])}" target="_blank" rel="noopener noreferrer">官方参会指南 ↗</a>
+    <a class="link-chip" href="{esc(share_kit["photo_album"])}" target="_blank" rel="noopener noreferrer">喔图高清云相册 ↗</a>
+  </div>
+</article>
+<article class="kit-card">
+  <h3>官方分发流量激励速览</h3>
+  <ul class="kit-list">{boost_li}</ul>
+</article>
+<article class="kit-card">
+  <h3>现场联名拍照打卡点</h3>
+  <ul class="kit-list">{spots_li}</ul>
+</article>"""
+
+
+def render_timeline(timeline):
+    return "\n".join(
+        f"""<article class="tl-item">
+  <div class="tl-meta">
+    <span class="tl-time">{esc(t["time"])}</span>
+    <span class="tl-tag">{esc(t["tag"])}</span>
+  </div>
+  <h3>{esc(t["phase"])}</h3>
+  <p>{esc(t["desc"])}</p>
+</article>"""
+        for t in timeline
+    )
+
+
+def render_demos(slots):
+    return "\n".join(
+        f"""<article class="demo-slot">
+  <div class="demo-slot-top">
+    <span>{esc(d["id"])} · {esc(d["team"])}</span>
+    <span>{esc(d["members"])}</span>
+  </div>
+  <strong>{esc(d["title"])}</strong>
+  <p>{esc(d["summary"])}</p>
+</article>"""
+        for d in slots
+    )
+
+
+def build_svg_platforms(creators):
+    counts = Counter()
+    for c in creators:
+        for p in c.get("platform_keys", []):
+            counts[p] += 1
+    ordered = [
+        ("微信公众号", "#2563EB"),
+        ("小红书", "#E11D48"),
+        ("GitHub", "#0F172A"),
+        ("即刻", "#D97706"),
+        ("X", "#334155"),
+        ("抖音", "#0284C7"),
+        ("B站", "#EC4899"),
+        ("观猹", "#7C3AED"),
+        ("播客", "#059669"),
+        ("Bonjour", "#EA580C"),
+    ]
+    rows = sorted(
+        [(label, counts[label], color) for label, color in ordered if counts[label] > 0],
+        key=lambda x: (-x[1], x[0]),
+    )
+    max_val = max(v for _, v, _ in rows) if rows else 1
+    height = 36 + len(rows) * 32 + 20
+    bars = []
+    for i, (label, val, color) in enumerate(rows):
+        y = 30 + i * 32
+        bar_w = int((val / max_val) * 310)
+        bars.append(
+            f'<text x="96" y="{y + 15}" text-anchor="end" font-size="12.5" font-weight="600" fill="#1E293B">{esc(label)}</text>'
+            f'<rect x="108" y="{y + 2}" width="310" height="18" rx="5" fill="#E2E8F0"/>'
+            f'<rect x="108" y="{y + 2}" width="{bar_w}" height="18" rx="5" fill="{color}"/>'
+            f'<text x="{108 + bar_w + 8}" y="{y + 15}" font-size="12" font-weight="700" fill="#0F172A">{val} 位</text>'
+        )
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 {height}" role="img" aria-label="31位已核验博主主阵地平台覆盖分布">
+  <rect width="490" height="{height}" rx="8" fill="#FFFDF9"/>
+  {"".join(bars)}
+</svg>"""
+
+
+def build_svg_roles(stats):
+    items = [
+        ("圆桌核心嘉宾（已核验）", stats["roundtable_guests"], "#D97706"),
+        ("其他参会博主/投资人（已核验）", stats["verified_creators"], "#2563EB"),
+        ("参会成员（公开主号待补录）", stats["pending_onsite"], "#64748B"),
+        ("主办方 / 现场执行工作人员", stats["organizers_staff"], "#059669"),
+        ("角色待确认（fafa）", stats["role_unconfirmed"], "#94A3B8"),
+    ]
+    total = stats["unique_people"]
+    height = 36 + len(items) * 52 + 24
+    rows = []
+    for i, (label, val, color) in enumerate(items):
+        y = 28 + i * 52
+        pct = round(val * 100 / total)
+        bar_w = max(8, int((val / total) * 450))
+        rows.append(
+            f'<text x="20" y="{y + 12}" font-size="12.5" font-weight="600" fill="#1E293B">{esc(label)}</text>'
+            f'<text x="470" y="{y + 12}" text-anchor="end" font-size="12" font-weight="700" fill="#0F172A">{val} 人（{pct}%）</text>'
+            f'<rect x="20" y="{y + 20}" width="450" height="14" rx="7" fill="#E2E8F0"/>'
+            f'<rect x="20" y="{y + 20}" width="{bar_w}" height="14" rx="7" fill="{color}"/>'
+        )
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 {height}" role="img" aria-label="全群47位成员角色与核验结构">
+  <rect width="490" height="{height}" rx="8" fill="#FFFDF9"/>
+  {"".join(rows)}
+</svg>"""
+
+
+def main():
+    creators_data = json.loads((DATA / "creators.json").read_text("utf-8"))
+    skills_data = json.loads((DATA / "skills.json").read_text("utf-8"))
+    schedule_data = json.loads((DATA / "schedule.json").read_text("utf-8"))
+    demos_data = json.loads((DATA / "demos.json").read_text("utf-8"))
+
+    template = (SRC / "template.html").read_text("utf-8")
+    creators = creators_data["creators"]
+
+    replacements = {
+        "<!--BUILD:ROUNDTABLE_SSR-->": render_roundtable(creators),
+        "<!--BUILD:CREATORS_SSR-->": render_creators(creators),
+        "<!--BUILD:PENDING_SSR-->": render_pending(creators_data["pending_onsite"]),
+        "<!--BUILD:ORGANIZERS_SSR-->": render_organizers(creators_data["organizers"]),
+        "<!--BUILD:SKILLS_SSR-->": render_skills(skills_data["skills"]),
+        "<!--BUILD:PRODUCTS_SSR-->": render_products(skills_data["products"]),
+        "<!--BUILD:SVG_PLATFORMS-->": build_svg_platforms(creators),
+        "<!--BUILD:SVG_ROLES-->": build_svg_roles(creators_data["event"]["stats"]),
+        "<!--BUILD:KIT_SSR-->": render_kit(schedule_data["share_kit"]),
+        "<!--BUILD:TIMELINE_SSR-->": render_timeline(schedule_data["timeline"]),
+        "<!--BUILD:DEMOS_SSR-->": render_demos(demos_data["slots"]),
+    }
+
+    rendered = template
+    for marker, fragment in replacements.items():
+        if marker not in rendered:
+            raise RuntimeError(f"Missing template marker: {marker}")
+        rendered = rendered.replace(marker, fragment)
+
+    (ROOT / "index.html").write_text(rendered, "utf-8")
+    shutil.copy2(SRC / "styles.css", ROOT / "styles.css")
+    shutil.copy2(SRC / "app.js", ROOT / "app.js")
+
+    bundle = {
+        "event": creators_data["event"],
+        "creators": creators,
+        "skills": skills_data["skills"],
+        "products": skills_data["products"],
+    }
+    (ROOT / "data.js").write_text(
+        "window.DOUBAO_MCD_DATA = " + json.dumps(bundle, ensure_ascii=False, indent=2) + ";\n",
+        "utf-8",
+    )
+    print(f"Built index.html ({len(rendered):,} bytes), styles.css, app.js, data.js")
+
+
+if __name__ == "__main__":
+    main()

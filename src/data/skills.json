@@ -1,0 +1,184 @@
+{
+  "skills": [
+    {
+      "id": "S01",
+      "name": "DoubaoWorkGuide · 豆包工作蓝皮书",
+      "author": "摸鱼小李 × 甲木 × 刘聪NLP × 袋鼠帝 × 苍何",
+      "category": "官方实践指南",
+      "summary": "圆桌 5 位联创共同编写的豆包工作系统化实战蓝皮书与案例集，覆盖个人提效与团队工作流。",
+      "url": "https://doubaowork.homes/",
+      "repo": "https://github.com/AlephAITech/DoubaoWorkGuide"
+    },
+    {
+      "id": "S02",
+      "name": "gzh-design-skill",
+      "author": "甲木 × 摸鱼小李",
+      "category": "内容排版 Skill",
+      "summary": "微信公众号自动化高审美排版 Agent Skill（含经典「摸鱼绿」等主题），一键把 Markdown 变成可直接发布的精排长文。",
+      "url": "https://github.com/isjiamu/gzh-design-skill",
+      "repo": "https://github.com/isjiamu/gzh-design-skill"
+    },
+    {
+      "id": "S03",
+      "name": "cangjie-skill（仓颉）",
+      "author": "袋鼠帝",
+      "category": "知识蒸馏 Skill",
+      "summary": "把专家经验、长文与业务 SOP 蒸馏为可复用 Agent Skills 的开源工具链，配套专属官网文档。",
+      "url": "https://cangjie-skill.com/",
+      "repo": "https://github.com/kangarooking"
+    },
+    {
+      "id": "S04",
+      "name": "z-skills（28+ 本地 Agent 技能库）",
+      "author": "Ai学习的老章",
+      "category": "综合技能库",
+      "summary": "覆盖研究、写作、互动式 HTML/PPT（代表作《纸的背面》）与知识整理的 28+ 个开箱即用本地技能包。",
+      "url": "https://github.com/tjxj/z-skills",
+      "repo": "https://github.com/tjxj/z-skills"
+    },
+    {
+      "id": "S05",
+      "name": "esther-design-system",
+      "author": "Esther不二",
+      "category": "设计系统 Skill",
+      "summary": "个人品牌设计规范 + AI Skill 一体化仓库，一套 token 一键生成网页、Landing Page、小红书图文卡与公众号排版。",
+      "url": "https://github.com/esthersjw/esther-design-system",
+      "repo": "https://github.com/esthersjw/esther-design-system"
+    },
+    {
+      "id": "S06",
+      "name": "hotspots-skill",
+      "author": "Allen（木马人）",
+      "category": "热点监控 Skill",
+      "summary": "多平台热榜与 X（Twitter）热帖聚合 Agent Skill，助力 AI 自媒体选题雷达与每日热点速览。",
+      "url": "https://github.com/allenGKC/hotspots-skill",
+      "repo": "https://github.com/allenGKC/hotspots-skill"
+    },
+    {
+      "id": "S07",
+      "name": "xiangruiai-toolkit",
+      "author": "李祥瑞（祥瑞的上下文）",
+      "category": "上下文工程工具箱",
+      "summary": "围绕 Agent 上下文管理、主体连续性与企业落地 SOP 沉淀的实用脚本与工作流工具箱。",
+      "url": "https://github.com/xiangruiai/xiangruiai-toolkit",
+      "repo": "https://github.com/xiangruiai/xiangruiai-toolkit"
+    },
+    {
+      "id": "S08",
+      "name": "media-publish-check",
+      "author": "Sherry小水",
+      "category": "发布合规 Skill",
+      "summary": "自媒体多平台发布前的自动化审校与质检 Skill，减少错别字、敏感词与排版翻车。",
+      "url": "https://xshuiai.github.io/media-publish-check/",
+      "repo": "https://github.com/XshuiAi/media-publish-check"
+    },
+    {
+      "id": "S09",
+      "name": "atutun-xhs-cover-v2",
+      "author": "阿囤囤（庞滚滚）",
+      "category": "爆款封面 Skill",
+      "summary": "小红书高点击率图文封面生成 Skill，面向非程序员/文科生友好的视觉包装工作流。",
+      "url": "https://github.com/panggungunvibe/atutun-xhs-cover-v2",
+      "repo": "https://github.com/panggungunvibe/atutun-xhs-cover-v2"
+    },
+    {
+      "id": "S10",
+      "name": "linyuebanzi-skills",
+      "author": "林月半子",
+      "category": "配图与工作流 Skill",
+      "summary": "「林月半子的 AI 笔记」开源 Claude Code 配图与跨平台排版技能集合（写一篇公众号同步出小红书）。",
+      "url": "https://github.com/lqshow/linyuebanzi-skills",
+      "repo": "https://github.com/lqshow/linyuebanzi-skills"
+    },
+    {
+      "id": "S11",
+      "name": "hyperframes-motion-library",
+      "author": "栗噔噔",
+      "category": "视频动效流水线",
+      "summary": "面向 AI 自动化视频生产的动效组件库，加速口播与科技短视频的工程化批量出片。",
+      "url": "https://github.com/nutllwhy/hyperframes-motion-library",
+      "repo": "https://github.com/nutllwhy/hyperframes-motion-library"
+    },
+    {
+      "id": "S12",
+      "name": "WeSight & canghe-skills",
+      "author": "苍何",
+      "category": "开源应用与技能",
+      "summary": "涵盖 WeSight、awesome-gpt-image-2 与 canghe-skills 的全栈 AI 开发者开源生态。",
+      "url": "https://github.com/freestylefly",
+      "repo": "https://github.com/freestylefly"
+    }
+  ],
+  "products": [
+    {
+      "name": "WaytoAGI（通往AGI之路）",
+      "owner": "西琦AJ",
+      "kind": "开源社区 / 知识库",
+      "summary": "国内最具影响力的开源 AI 知识库与共学社区，收录海量前沿实战教程与活动实录。",
+      "url": "https://www.waytoagi.com/"
+    },
+    {
+      "name": "TATALAB · AI 时代课代表",
+      "owner": "塔塔·TATALAB",
+      "kind": "个人站 / 知识库",
+      "summary": "Vibe Coding、AI 审美设计与 OPC 一人公司实战入口。",
+      "url": "https://www.tatalab.ai/"
+    },
+    {
+      "name": "Yomoa AI",
+      "owner": "阿囤囤（庞滚滚）",
+      "kind": "独立产品",
+      "summary": "Social Personal AI 键盘应用，前字节 PM 团队裸辞创业作品。",
+      "url": "https://youyouai.enactflow.com/"
+    },
+    {
+      "name": "Draw Your Music",
+      "owner": "Sherry小水",
+      "kind": "互动 Web 产品",
+      "summary": "用画笔实时生成音乐的创意交互 AI 小应用。",
+      "url": "https://drawyourmusic.app/"
+    },
+    {
+      "name": "万涂幻象开源知识库（311+篇）",
+      "owner": "李祥瑞",
+      "kind": "飞书知识库",
+      "summary": "系统整理企业 AI 落地、上下文工程与豆包工作深度实操指南。",
+      "url": "https://vantasma.feishu.cn/wiki/space/7574356946532925441"
+    },
+    {
+      "name": "OPC Gate · 全国 36 城 OPC 政策导航",
+      "owner": "siuser小伟",
+      "kind": "独立产品",
+      "summary": "面向一人公司（OPC）创业者的城市政策、算力与工具落地指南。",
+      "url": "https://opcgate.com"
+    },
+    {
+      "name": "播客《大好机会》",
+      "owner": "泛函",
+      "kind": "小宇宙播客",
+      "summary": "对话明星 AI 公司创始人与核心操盘手，拆解 AI 时代的职业跃迁与增长机会。",
+      "url": "https://www.xiaoyuzhoufm.com/podcast/6a4f7046a7a9cdd702f33dfa"
+    },
+    {
+      "name": "播客《狗不扯蛋》&《煮韭｜猫狗FM》",
+      "owner": "梁金鑫（梁狗蛋）",
+      "kind": "小宇宙播客",
+      "summary": "金融投研老炮视角的二级市场观察、创业踩坑复盘与 AI 时代投资思考。",
+      "url": "https://www.xiaoyuzhoufm.com/podcast/678a1c92706fdcdc320bd92d"
+    },
+    {
+      "name": "视频播客《采访100位AI从业者》",
+      "owner": "Bamboo竹子🎋（AI竹子说）",
+      "kind": "视频播客 / 人物访谈",
+      "summary": "深度记录 100 位一线 AI 创业者、开发者与内容人的真实路径与反滤镜思考。",
+      "url": "https://bonjour.bio/ftheqy"
+    },
+    {
+      "name": "张北海 · R2ML & 个人知识站",
+      "owner": "Ai学习的老章",
+      "kind": "个人站 / 开源教材",
+      "summary": "机器学习与大模型实战方法论、白皮书与本地 Agent 工程笔记。",
+      "url": "https://zhanglearning.com"
+    }
+  ]
+}
