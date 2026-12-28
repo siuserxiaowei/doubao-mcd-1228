@@ -1,18 +1,111 @@
 {
-  "version": "v1.0-pre-demo",
-  "status_note": "16:40 开造、18:30 现场 12 组展示结束后，直接向本文件填入作品名、队名与链接并重跑 python3 build.py，即刻自动渲染完整 Demo 展示墙。",
+  "version": "v1.2-live-sync",
+  "submission_form_url": "https://www.doubao.com/share/base/form/shrcna3thX9hTn82VDahmejjq7c",
+  "status_note": "已同步截至 19:30 群内披露的小队分组与拉票作品（第 6 组互动小游戏、第 10 组《一织到底》及《咩有烦恼 · 3D 现场版》）。其余小组提交链接与颁奖结果可随时热更新至本文件。",
+  "featured_demo": {
+    "badge": "现场实机已收录 · 麦当羊 × 豆包工作",
+    "title": "《咩有烦恼 · 3D 现场版》",
+    "subtitle": "3D 羊毛毡质感解压剃毛 & 大小同款围巾彩蛋小游戏",
+    "image": "assets/photos/demo_mieyoufannao.jpg",
+    "summary": "100 分钟现场 Vibe Build 实机产出：用豆包工作协同收敛完整 PRD、数值与 15 款围巾花色体系，落地 Three.js 3D 羊毛毡呼吸小羊、沿刀口卷毛落篮、电推变调音效、80% 织围巾 + 100% 一大一小同款围巾隐藏彩蛋与 20 秒计时榜。",
+    "highlights": ["Three.js 3D 羊毛毡渲染", "100% 大小同款围巾彩蛋", "15 款围巾图鉴 & 20s 计时榜", "豆包工作协同 PRD 落地"]
+  },
   "slots": [
-    {"id": "G01", "team": "第 01 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "1 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
-    {"id": "G02", "team": "第 02 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "2 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
-    {"id": "G03", "team": "第 03 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "3 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
-    {"id": "G04", "team": "第 04 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "4 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
-    {"id": "G05", "team": "第 05 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "5 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
-    {"id": "G06", "team": "第 06 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "6 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
-    {"id": "G07", "team": "第 07 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "7 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
-    {"id": "G08", "team": "第 08 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "8 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
-    {"id": "G09", "team": "第 09 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "9 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
-    {"id": "G10", "team": "第 10 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "10 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
-    {"id": "G11", "team": "第 11 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "11 号牌小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"},
-    {"id": "G12", "team": "第 12 组", "status": "live-pending", "title": "18:30 加鸡腿路演待收录", "members": "国王 / 皇后小队", "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"}
+    {
+      "id": "G01",
+      "team": "第 01 组",
+      "status": "team-confirmed",
+      "title": "1 号牌小队 · 路演作品待补链",
+      "members": "李祥瑞 等",
+      "summary": "已完成抽卡组队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
+    },
+    {
+      "id": "G02",
+      "team": "第 02 组",
+      "status": "team-confirmed",
+      "title": "2 号牌小队 · 路演作品待补链",
+      "members": "so 等",
+      "summary": "已完成抽卡组队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
+    },
+    {
+      "id": "G03",
+      "team": "第 03 组",
+      "status": "team-confirmed",
+      "title": "3 号牌小队 · 路演作品待补链",
+      "members": "图图Elle 等",
+      "summary": "已完成抽卡组队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
+    },
+    {
+      "id": "G04",
+      "team": "第 04 组",
+      "status": "team-confirmed",
+      "title": "4 号牌小队 · 路演作品待补链",
+      "members": "小雨 等",
+      "summary": "已完成抽卡组队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
+    },
+    {
+      "id": "G05",
+      "team": "第 05 组",
+      "status": "team-confirmed",
+      "title": "5 号牌小队 · 路演作品待补链",
+      "members": "Ai学习的老章 等",
+      "summary": "已完成抽卡组队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
+    },
+    {
+      "id": "G06",
+      "team": "第 06 组",
+      "status": "announced",
+      "title": "6 号互动小游戏（已提交并群内拉票）",
+      "members": "李守一 Demon · Allen丁翔 · Mia🌟 等",
+      "summary": "19:19 在群内率先放出实机演示视频与预览图并完成官方提报，主打轻快上头的互动小游戏体验。"
+    },
+    {
+      "id": "G07",
+      "team": "第 07 组",
+      "status": "team-confirmed",
+      "title": "7 号牌小队 · 路演作品待补链",
+      "members": "野生杀妹 · 金三 等",
+      "summary": "已完成抽卡组队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
+    },
+    {
+      "id": "G08",
+      "team": "第 08 组",
+      "status": "team-confirmed",
+      "title": "8 号牌小队 · 路演作品待补链",
+      "members": "雪佬AI边界 · 刘聪NLP · H💭 等",
+      "summary": "已完成抽卡组队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
+    },
+    {
+      "id": "G09",
+      "team": "第 09 组",
+      "status": "live-pending",
+      "title": "9 号牌小队 · 路演作品待收录",
+      "members": "9 号牌小队",
+      "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"
+    },
+    {
+      "id": "G10",
+      "team": "第 10 组",
+      "status": "announced",
+      "title": "《一织到底》（已发图拉票）",
+      "members": "塔塔·TATALAB · Bamboo · chelleli 等",
+      "summary": "19:17 塔塔在群内首发作品海报与界面预览拉票，凭借高完成度与趣味玩法收获群友刷屏点赞。"
+    },
+    {
+      "id": "G11",
+      "team": "第 11 组",
+      "status": "live-pending",
+      "title": "11 号牌小队 · 路演作品待收录",
+      "members": "11 号牌小队",
+      "summary": "散场后补入作品亮点、豆包工作实操路径与在线体验地址。"
+    },
+    {
+      "id": "G12",
+      "team": "第 12 组",
+      "status": "team-confirmed",
+      "title": "国王/皇后队 · 路演作品待补链",
+      "members": "Sherry小水 · 阿囤囤 等",
+      "summary": "两国王 + 两皇后配对小队，待官方表汇总或小队成员补充作品名称与在线体验链接。"
+    }
   ]
 }

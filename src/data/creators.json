@@ -10,12 +10,12 @@
     "feishu_directory_url": "https://vi8r050ecuz.feishu.cn/docx/Oz9kdHS48oQljYxXohlc8AEtnxd",
     "repo_url": "https://github.com/siuserxiaowei/doubao-mcd-1228",
     "stats": {
-      "total_accounts": 48,
-      "unique_people": 47,
-      "verified_total": 31,
+      "total_accounts": 50,
+      "unique_people": 49,
+      "verified_total": 32,
       "roundtable_guests": 5,
-      "verified_creators": 26,
-      "pending_onsite": 10,
+      "verified_creators": 27,
+      "pending_onsite": 11,
       "organizers_staff": 5,
       "role_unconfirmed": 1
     }
@@ -206,18 +206,21 @@
     },
     {
       "id": "allen-dingxiang",
-      "name": "Allen丁翔",
+      "name": "Allen丁翔（小A聊聊AI）",
       "group_name": "Allen丁翔",
       "role": "全网 30 万粉 AI 博主 · 交大 AI Builder School 教练",
       "is_roundtable": false,
       "tracks": ["OPC 独立开发", "企业落地"],
-      "platform_keys": ["微信公众号", "抖音"],
-      "primary_platforms": ["短视频/图文矩阵（30万粉）", "Web.Cafe 出海社群"],
-      "copy_handle": "Allen丁翔",
-      "copy_label": "全网搜索：Allen丁翔",
-      "one_liner": "全网约 30 万粉 AI 博主与出海应用开发者；前触宝 AI Lab 产品负责人 / 返利科技资深产品总监，上海交大「AI Builder School」主讲教练。",
-      "tags": ["AI出海", "超级个体", "产品增长", "交大AI教练"],
-      "links": []
+      "platform_keys": ["微信公众号", "抖音", "X"],
+      "primary_platforms": ["抖音/视频号（小A聊聊AI）", "X", "Web.Cafe 出海社群"],
+      "copy_handle": "小A聊聊AI",
+      "copy_label": "全网搜索：小A聊聊AI / Allen丁翔",
+      "one_liner": "全网约 30 万粉 AI 博主（「小A聊聊AI」）与出海应用开发者；前触宝 AI Lab 产品负责人 / 返利科技资深产品总监，上海交大「AI Builder School」主讲教练。",
+      "tags": ["小A聊聊AI", "AI出海", "超级个体", "交大AI教练"],
+      "links": [
+        {"platform": "X", "label": "X @Allennumber1", "url": "https://x.com/Allennumber1"},
+        {"platform": "抖音", "label": "抖音 小A聊聊AI", "url": "https://www.douyin.com/shipin/7471074363761231887"}
+      ]
     },
     {
       "id": "esther-buer",
@@ -618,19 +621,38 @@
         {"platform": "抖音", "label": "抖音", "url": "https://m.douyin.com/share/user/MS4wLjABAAAAnCSdtdKbPydPcaUk9IK4QVZ_xgJ5dYAqe3VzSdCDnsLCyNO_qyrk4yaYIGkEJ4K4"},
         {"platform": "官网", "label": "opcgate.com", "url": "https://opcgate.com"}
       ]
+    },
+    {
+      "id": "hu-hongji",
+      "name": "胡宏基（野生极客老胡）",
+      "group_name": "Emergency",
+      "role": "烛见实验室 / Red Agent Team 创始人 · AI Agent 实战极客",
+      "is_roundtable": false,
+      "tracks": ["企业落地", "开源 Skill", "OPC 独立开发"],
+      "platform_keys": ["GitHub", "微信公众号"],
+      "primary_platforms": ["个人官网（unvw.com）", "GitHub", "微信公众号"],
+      "copy_handle": "野生极客老胡",
+      "copy_label": "全网搜索：野生极客老胡",
+      "one_liner": "从货车司机跨界成为 AI Agent 实战开发者的代表人物（获 CCTV-2 / 中国新闻周刊 / 凤凰科技专题报道）；创立烛见实验室（Augenos Lab / Red Agent Team），深耕企业与高校真实场景 Agent 落地。",
+      "tags": ["野生极客老胡", "烛见实验室", "Red Agent Team", "企业Agent落地"],
+      "links": [
+        {"platform": "官网", "label": "威海AI｜关于老胡", "url": "https://www.unvw.com/about.html"},
+        {"platform": "GitHub", "label": "GitHub @redagentteam", "url": "https://github.com/redagentteam"}
+      ]
     }
   ],
   "pending_onsite": [
     {"id": "p-jinyan", "group_name": "瑾岩（阿囤囤）", "clue": "阿囤囤 / Yomoa AI 团队成员（共用主品牌矩阵），个人独立号待确认"},
-    {"id": "p-xiaoyu", "group_name": "小雨", "clue": "观猹「猹客行」关联 AI 博主，现场参与抽卡组队，公开主号名待补"},
+    {"id": "p-xiaoyu", "group_name": "小雨", "clue": "观猹「猹客行」关联 AI 博主，现场参与抽卡组队（4 号队），公开主号名待补"},
     {"id": "p-taiyangjun", "group_name": "太阳君", "clue": "参会博主，公网重名噪声高，公开主阵地与 Handle 待补"},
     {"id": "p-tiancai", "group_name": "我爸让我把网名改成甜菜", "clue": "活跃于 AI 博主群，公开主号名与微信昵称大概率不同，待补"},
-    {"id": "p-mia", "group_name": "Mia🌟", "clue": "社群强链接节点（邀入林月半子与夏虫），通用英文名待补公开主号"},
-    {"id": "p-hayley", "group_name": "chelleli（HayleyChe）", "clue": "东南亚品牌出海背景，现场与 Bamboo 组 10 号队，公开主号待补"},
+    {"id": "p-mia", "group_name": "Mia🌟", "clue": "社群强链接节点（现场第 6 组核心成员），通用英文名待补公开主号"},
+    {"id": "p-hayley", "group_name": "chelleli（HayleyChe）", "clue": "东南亚品牌出海背景，现场第 10 组《一织到底》核心成员，公开主号待补"},
     {"id": "p-jeffyang", "group_name": "JeffYang_", "clue": "12-28 扫码入群，通用英文名待补公开主号与赛道标签"},
     {"id": "p-turing", "group_name": "Turing", "clue": "由管理员邀入，AI 圈高频通用英文名，待补公开主号"},
-    {"id": "p-so", "group_name": "so", "clue": "现场寻 2 号队友的参会嘉宾，极短昵称公网无索引，待补"},
-    {"id": "p-h", "group_name": "H💭", "clue": "参会成员，单字母昵称公网无索引，待补"}
+    {"id": "p-so", "group_name": "so", "clue": "现场第 2 组参会嘉宾，极短昵称公网无索引，待补"},
+    {"id": "p-h", "group_name": "H💭", "clue": "现场第 8 组参会成员（与雪佬、刘聪NLP 同队），单字母昵称待补"},
+    {"id": "p-xiaolei", "group_name": "小雷雷雷雷子", "clue": "12-28 下午由 Ai学习的老章邀入群，公开主号名与赛道待补"}
   ],
   "organizers": [
     {"name": "苏泰宇（demons）", "role": "活动群主 · 豆包工作创作者生态运营"},

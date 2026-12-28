@@ -1,6 +1,6 @@
 {
   "album_url": "https://m.alltuu.com/album/9fd2d35baaebb64affd5345c80ef92b9/?from=qrCode&menu=live",
-  "note": "首批精选 5 张官方高清实拍与伴手礼原图（1440×1080 / 1254×1881）；如需追加更多喔图现场原片，直接存入 assets/photos/ 并补充本清单重跑 python3 build.py 即可自动接入灯箱。",
+  "note": "收录 7 张高清实拍与现场作品实机图（5 张官方布置/伴手礼 + 1 张现场抽卡分组实拍 + 1 张 3D 现场 Demo 实机图）+ 1 张喔图实时云相册直达卡。",
   "photos": [
     {
       "id": "venue_standees",
@@ -36,6 +36,20 @@
       "title": "12.28 限定伴手礼礼盒全套",
       "caption": "内含鸡腿/薯条捏捏、胶片透卡、豆姐加鸡腿贴纸、瑞幸咖啡卡及造景贴纸。",
       "tag": "伴手礼"
+    },
+    {
+      "id": "onsite_tarot_swords6",
+      "file": "assets/photos/onsite_tarot_swords6.jpg",
+      "title": "开场抽卡组队现场实拍 · 宝剑 6",
+      "caption": "新梅广场 2F 麦当劳现场真实抓拍：手持塔罗牌「宝剑 6」寻找 6 号队友（摄影：Allen丁翔）。",
+      "tag": "现场实拍"
+    },
+    {
+      "id": "demo_mieyoufannao",
+      "file": "assets/photos/demo_mieyoufannao.jpg",
+      "title": "《咩有烦恼 · 3D 现场版》实机预览",
+      "caption": "麦当羊 × 豆包工作 100 分钟现场作品：Three.js 3D 羊毛毡解压剃毛织围巾小游戏。",
+      "tag": "现场 Demo"
     }
   ]
 }

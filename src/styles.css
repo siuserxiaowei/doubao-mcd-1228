@@ -1194,8 +1194,8 @@ html[data-grid="off"] .ambient-glow {
 /* HD Venue Gallery & Lightbox */
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
 }
 
 .photo-card {
@@ -1402,9 +1402,67 @@ html[data-grid="off"] .ambient-glow {
   flex-wrap: wrap;
 }
 
+.demos-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
 .demos-head h3 {
   margin: 0;
   font-size: 17px;
+}
+
+.featured-demo {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 20px;
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elev);
+  margin-bottom: 18px;
+  align-items: center;
+}
+
+.featured-demo-media {
+  border-radius: 10px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+}
+
+.featured-demo-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.featured-demo-body h4 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.featured-demo-body p {
+  margin: 0 0 12px;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
+.demo-slot-live {
+  border-style: solid;
+  border-color: var(--border-strong);
+  background: var(--bg-elev);
+}
+
+.demo-slot-team {
+  border-style: solid;
+  border-color: var(--border);
 }
 
 .status-badge {
@@ -1437,9 +1495,40 @@ html[data-grid="off"] .ambient-glow {
 
 .demo-slot-top {
   display: flex;
+  align-items: center;
   justify-content: space-between;
+  gap: 8px;
   font-size: 11.5px;
   color: var(--text-dim);
+  margin-bottom: 8px;
+}
+
+.demo-slot-id {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.demo-pill {
+  flex-shrink: 0;
+  font-size: 10.5px;
+  font-weight: 600;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+}
+
+.demo-pill-live {
+  background: var(--accent-soft);
+  border-color: var(--border-strong);
+  color: var(--accent);
+}
+
+.demo-slot-members {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--brand-blue);
   margin-bottom: 6px;
 }
 
@@ -1532,6 +1621,9 @@ html[data-grid="off"] .ambient-glow {
   .demos-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+  .featured-demo {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 760px) {
@@ -1593,7 +1685,8 @@ html[data-grid="off"] .ambient-glow {
   .kit-grid,
   .gallery-grid,
   .pending-grid,
-  .organizer-grid {
+  .organizer-grid,
+  .demos-grid {
     grid-template-columns: 1fr;
   }
   .lightbox {

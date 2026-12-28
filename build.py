@@ -243,18 +243,45 @@ def render_timeline(timeline):
     )
 
 
+def render_featured_demo(featured):
+    if not featured:
+        return ""
+    chips = "".join(f'<span class="platform-chip">{esc(h)}</span>' for h in featured.get("highlights", []))
+    return f"""<article class="featured-demo">
+  <div class="featured-demo-media">
+    <img src="{esc(featured["image"])}" alt="{esc(featured["title"])}" loading="lazy" decoding="async">
+  </div>
+  <div class="featured-demo-body">
+    <span class="rt-badge">{esc(featured["badge"])}</span>
+    <h4>{esc(featured["title"])} · {esc(featured["subtitle"])}</h4>
+    <p>{esc(featured["summary"])}</p>
+    <div class="card-platforms">{chips}</div>
+  </div>
+</article>"""
+
+
 def render_demos(slots):
-    return "\n".join(
-        f"""<article class="demo-slot">
+    out = []
+    for d in slots:
+        status = d.get("status", "live-pending")
+        extra_cls = " demo-slot-live" if status == "announced" else (" demo-slot-team" if status == "team-confirmed" else "")
+        badge = (
+            '<span class="demo-pill demo-pill-live">已拉票</span>'
+            if status == "announced"
+            else ('<span class="demo-pill">已组队</span>' if status == "team-confirmed" else '<span class="demo-pill">待收录</span>')
+        )
+        out.append(
+            f"""<article class="demo-slot{extra_cls}">
   <div class="demo-slot-top">
-    <span>{esc(d["id"])} · {esc(d["team"])}</span>
-    <span>{esc(d["members"])}</span>
+    <span class="demo-slot-id">{esc(d["id"])} · {esc(d["team"])}</span>
+    {badge}
   </div>
   <strong>{esc(d["title"])}</strong>
+  <div class="demo-slot-members">{esc(d["members"])}</div>
   <p>{esc(d["summary"])}</p>
 </article>"""
-        for d in slots
-    )
+        )
+    return "\n".join(out)
 
 
 def build_svg_platforms(creators):
@@ -290,7 +317,7 @@ def build_svg_platforms(creators):
             f'<rect x="108" y="{y + 2}" width="{bar_w}" height="18" rx="5" fill="{color}"/>'
             f'<text x="{108 + bar_w + 8}" y="{y + 15}" font-size="12" font-weight="700" fill="#0F172A">{val} 位</text>'
         )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 {height}" role="img" aria-label="31位已核验博主主阵地平台覆盖分布">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 {height}" role="img" aria-label="{len(creators)}位已核验博主主阵地平台覆盖分布">
   <rect width="490" height="{height}" rx="8" fill="#FFFDF9"/>
   {"".join(bars)}
 </svg>"""
@@ -317,7 +344,7 @@ def build_svg_roles(stats):
             f'<rect x="20" y="{y + 20}" width="450" height="14" rx="7" fill="#E2E8F0"/>'
             f'<rect x="20" y="{y + 20}" width="{bar_w}" height="14" rx="7" fill="{color}"/>'
         )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 {height}" role="img" aria-label="全群47位成员角色与核验结构">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 {height}" role="img" aria-label="全群{total}位成员角色与核验结构">
   <rect width="490" height="{height}" rx="8" fill="#FFFDF9"/>
   {"".join(rows)}
 </svg>"""
@@ -345,6 +372,7 @@ def main():
         "<!--BUILD:KIT_SSR-->": render_kit(schedule_data["share_kit"]),
         "<!--BUILD:GALLERY_SSR-->": render_gallery(photos_data["photos"]),
         "<!--BUILD:TIMELINE_SSR-->": render_timeline(schedule_data["timeline"]),
+        "<!--BUILD:FEATURED_DEMO_SSR-->": render_featured_demo(demos_data.get("featured_demo")),
         "<!--BUILD:DEMOS_SSR-->": render_demos(demos_data["slots"]),
     }
 

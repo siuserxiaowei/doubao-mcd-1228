@@ -10,12 +10,12 @@ window.DOUBAO_MCD_DATA = {
     "feishu_directory_url": "https://vi8r050ecuz.feishu.cn/docx/Oz9kdHS48oQljYxXohlc8AEtnxd",
     "repo_url": "https://github.com/siuserxiaowei/doubao-mcd-1228",
     "stats": {
-      "total_accounts": 48,
-      "unique_people": 47,
-      "verified_total": 31,
+      "total_accounts": 50,
+      "unique_people": 49,
+      "verified_total": 32,
       "roundtable_guests": 5,
-      "verified_creators": 26,
-      "pending_onsite": 10,
+      "verified_creators": 27,
+      "pending_onsite": 11,
       "organizers_staff": 5,
       "role_unconfirmed": 1
     }
@@ -527,7 +527,7 @@ window.DOUBAO_MCD_DATA = {
     },
     {
       "id": "allen-dingxiang",
-      "name": "Allen丁翔",
+      "name": "Allen丁翔（小A聊聊AI）",
       "group_name": "Allen丁翔",
       "role": "全网 30 万粉 AI 博主 · 交大 AI Builder School 教练",
       "is_roundtable": false,
@@ -537,22 +537,35 @@ window.DOUBAO_MCD_DATA = {
       ],
       "platform_keys": [
         "微信公众号",
-        "抖音"
+        "抖音",
+        "X"
       ],
       "primary_platforms": [
-        "短视频/图文矩阵（30万粉）",
+        "抖音/视频号（小A聊聊AI）",
+        "X",
         "Web.Cafe 出海社群"
       ],
-      "copy_handle": "Allen丁翔",
-      "copy_label": "全网搜索：Allen丁翔",
-      "one_liner": "全网约 30 万粉 AI 博主与出海应用开发者；前触宝 AI Lab 产品负责人 / 返利科技资深产品总监，上海交大「AI Builder School」主讲教练。",
+      "copy_handle": "小A聊聊AI",
+      "copy_label": "全网搜索：小A聊聊AI / Allen丁翔",
+      "one_liner": "全网约 30 万粉 AI 博主（「小A聊聊AI」）与出海应用开发者；前触宝 AI Lab 产品负责人 / 返利科技资深产品总监，上海交大「AI Builder School」主讲教练。",
       "tags": [
+        "小A聊聊AI",
         "AI出海",
         "超级个体",
-        "产品增长",
         "交大AI教练"
       ],
-      "links": []
+      "links": [
+        {
+          "platform": "X",
+          "label": "X @Allennumber1",
+          "url": "https://x.com/Allennumber1"
+        },
+        {
+          "platform": "抖音",
+          "label": "抖音 小A聊聊AI",
+          "url": "https://www.douyin.com/shipin/7471074363761231887"
+        }
+      ]
     },
     {
       "id": "esther-buer",
@@ -1581,6 +1594,48 @@ window.DOUBAO_MCD_DATA = {
           "platform": "官网",
           "label": "opcgate.com",
           "url": "https://opcgate.com"
+        }
+      ]
+    },
+    {
+      "id": "hu-hongji",
+      "name": "胡宏基（野生极客老胡）",
+      "group_name": "Emergency",
+      "role": "烛见实验室 / Red Agent Team 创始人 · AI Agent 实战极客",
+      "is_roundtable": false,
+      "tracks": [
+        "企业落地",
+        "开源 Skill",
+        "OPC 独立开发"
+      ],
+      "platform_keys": [
+        "GitHub",
+        "微信公众号"
+      ],
+      "primary_platforms": [
+        "个人官网（unvw.com）",
+        "GitHub",
+        "微信公众号"
+      ],
+      "copy_handle": "野生极客老胡",
+      "copy_label": "全网搜索：野生极客老胡",
+      "one_liner": "从货车司机跨界成为 AI Agent 实战开发者的代表人物（获 CCTV-2 / 中国新闻周刊 / 凤凰科技专题报道）；创立烛见实验室（Augenos Lab / Red Agent Team），深耕企业与高校真实场景 Agent 落地。",
+      "tags": [
+        "野生极客老胡",
+        "烛见实验室",
+        "Red Agent Team",
+        "企业Agent落地"
+      ],
+      "links": [
+        {
+          "platform": "官网",
+          "label": "威海AI｜关于老胡",
+          "url": "https://www.unvw.com/about.html"
+        },
+        {
+          "platform": "GitHub",
+          "label": "GitHub @redagentteam",
+          "url": "https://github.com/redagentteam"
         }
       ]
     }
