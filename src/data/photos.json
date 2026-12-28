@@ -1,0 +1,41 @@
+{
+  "album_url": "https://m.alltuu.com/album/9fd2d35baaebb64affd5345c80ef92b9/?from=qrCode&menu=live",
+  "note": "首批精选 5 张官方高清实拍与伴手礼原图（1440×1080 / 1254×1881）；如需追加更多喔图现场原片，直接存入 assets/photos/ 并补充本清单重跑 python3 build.py 即可自动接入灯箱。",
+  "photos": [
+    {
+      "id": "venue_standees",
+      "file": "assets/photos/venue_standees.jpg",
+      "title": "麦当劳叔叔 × 奶昔大哥 × 汉堡神偷联名主墙",
+      "caption": "上海麦当劳新梅广场店 2F 全套联名墙面立牌与空中吊牌：「辛苦一年，加个鸡腿！」",
+      "tag": "现场布置"
+    },
+    {
+      "id": "venue_mirror",
+      "file": "assets/photos/venue_mirror.jpg",
+      "title": "烟花异形打卡镜 & 豆包持鸡腿立牌",
+      "caption": "签到区热门打卡点：弧形烟花镜面 + 豆包工作联名立牌 + 麦当劳叔叔主题展架。",
+      "tag": "打卡点"
+    },
+    {
+      "id": "venue_tables",
+      "file": "assets/photos/venue_tables.jpg",
+      "title": "「辛苦一年，加个鸡腿」联名餐桌与亚克力桌牌",
+      "caption": "全桌铺设粉紫渐变联名桌贴与豆包工作亚克力立牌，100 分钟开造现场工位。",
+      "tag": "开造工位"
+    },
+    {
+      "id": "venue_bags",
+      "file": "assets/photos/venue_bags.jpg",
+      "title": "定制牛皮纸餐袋与限定人物贴纸",
+      "caption": "麦当劳经典牛皮纸餐袋封口全部换上豆包工作限定卡通贴纸，放开吃、随便造。",
+      "tag": "联名周边"
+    },
+    {
+      "id": "venue_swag",
+      "file": "assets/photos/venue_swag.jpg",
+      "title": "12.28 限定伴手礼礼盒全套",
+      "caption": "内含鸡腿/薯条捏捏、胶片透卡、豆姐加鸡腿贴纸、瑞幸咖啡卡及造景贴纸。",
+      "tag": "伴手礼"
+    }
+  ]
+}

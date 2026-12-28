@@ -199,6 +199,36 @@ def render_kit(share_kit):
 </article>"""
 
 
+def render_gallery(photos):
+    out = []
+    for idx, p in enumerate(photos):
+        out.append(
+            f"""<figure class="photo-card">
+  <button type="button" class="photo-trigger" data-photo-idx="{idx}" data-full-src="{esc(p["file"])}" data-title="{esc(p["title"])}" data-caption="{esc(p["caption"])}" aria-label="放大查看：{esc(p["title"])}">
+    <img src="{esc(p["file"])}" alt="{esc(p["title"])}" loading="lazy" decoding="async">
+    <span class="photo-tag">{esc(p["tag"])}</span>
+  </button>
+  <figcaption class="photo-meta">
+    <strong>{esc(p["title"])}</strong>
+    <span>{esc(p["caption"])}</span>
+  </figcaption>
+</figure>"""
+        )
+    out.append(
+        """<article class="photo-card photo-card-cta">
+  <a class="photo-trigger" href="https://m.alltuu.com/album/9fd2d35baaebb64affd5345c80ef92b9/?from=qrCode&amp;menu=live" target="_blank" rel="noopener noreferrer" aria-label="前往喔图查看完整现场照片直播">
+    <img src="assets/photos/alltuu_cover.png" alt="1228 豆包工作邀你灵感开麦 · 喔图照片直播封面" loading="lazy" decoding="async">
+    <span class="photo-tag">实时云相册 ↗</span>
+  </a>
+  <div class="photo-meta">
+    <strong>喔图现场照片直播（持续更新）</strong>
+    <span>摄影摄像全程跟拍中，点击直达完整云相册查看圆桌、开放麦与 12 组 Demo 原片。</span>
+  </div>
+</article>"""
+    )
+    return "\n".join(out)
+
+
 def render_timeline(timeline):
     return "\n".join(
         f"""<article class="tl-item">
@@ -298,6 +328,7 @@ def main():
     skills_data = json.loads((DATA / "skills.json").read_text("utf-8"))
     schedule_data = json.loads((DATA / "schedule.json").read_text("utf-8"))
     demos_data = json.loads((DATA / "demos.json").read_text("utf-8"))
+    photos_data = json.loads((DATA / "photos.json").read_text("utf-8"))
 
     template = (SRC / "template.html").read_text("utf-8")
     creators = creators_data["creators"]
@@ -312,6 +343,7 @@ def main():
         "<!--BUILD:SVG_PLATFORMS-->": build_svg_platforms(creators),
         "<!--BUILD:SVG_ROLES-->": build_svg_roles(creators_data["event"]["stats"]),
         "<!--BUILD:KIT_SSR-->": render_kit(schedule_data["share_kit"]),
+        "<!--BUILD:GALLERY_SSR-->": render_gallery(photos_data["photos"]),
         "<!--BUILD:TIMELINE_SSR-->": render_timeline(schedule_data["timeline"]),
         "<!--BUILD:DEMOS_SSR-->": render_demos(demos_data["slots"]),
     }

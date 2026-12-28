@@ -53,7 +53,7 @@
       <a class="brand" href="#top" aria-label="返回顶部">
         <img src="mark.svg" alt="" width="28" height="28" class="brand-mark">
         <span class="brand-title">1228 无限「偷啃」</span>
-        <span class="brand-ver">v1.0</span>
+        <span class="brand-ver">v1.1</span>
       </a>
 
       <div class="topbar-right">
@@ -61,6 +61,7 @@
           <a href="#roundtable">圆桌 5 人</a>
           <a href="#directory">博主图谱</a>
           <a href="#workbench">Skills 武器库</a>
+          <a href="#gallery">现场实拍</a>
           <a href="#schedule">议程与 Demo</a>
         </nav>
 
@@ -295,7 +296,24 @@
       </div>
     </section>
 
-    <!-- Section 5: Timeline & v2.0 12-Demo Hot-Swap Wall -->
+    <!-- Section 5: HD Venue Gallery + Lightbox -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">LIVE GALLERY · HD VENUE &amp; SWAG</p>
+            <h2 class="section-title">现场联名布置与伴手礼高清实拍</h2>
+          </div>
+          <a class="inline-link" href="https://m.alltuu.com/album/9fd2d35baaebb64affd5345c80ef92b9/?from=qrCode&menu=live" target="_blank" rel="noopener noreferrer">前往喔图完整照片直播 ↗</a>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!--BUILD:GALLERY_SSR-->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Timeline & v2.0 12-Demo Hot-Swap Wall -->
     <section class="section" id="schedule">
       <div class="container">
         <div class="section-head">
@@ -338,6 +356,16 @@
       </div>
     </div>
   </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="高清大图预览" hidden>
+    <button type="button" class="lb-close" id="lbClose" aria-label="关闭大图">✕</button>
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="上一张">‹</button>
+    <figure class="lb-figure">
+      <img id="lbImg" src="" alt="">
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="下一张">›</button>
+  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
